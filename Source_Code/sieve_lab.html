@@ -1,0 +1,340 @@
+<title>SIEVE Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a lab notebook of three stacked "benches", each with controls on top and the live instrument below */
+:root{
+  --bg:#f6f7fa; --panel:#ffffff; --ink:#14213d; --muted:#5b677a; --line:#dde2ea;
+  --accent:#e8930f; --sieve:#2a78d6; --lru:#e0603a; --fifo:#2ea86e; --clock:#b58a00;
+  --hit:#2a78d6; --miss:#e34948; --cell:#eef1f6; --tie:#c3c2b7;
+  --display:"Fraunces",Cambria,Georgia,serif; --body:"IBM Plex Sans",Calibri,system-ui,sans-serif; --mono:"IBM Plex Mono",Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1526; --panel:#16203a; --ink:#e8ecf4; --muted:#9aa6bb; --line:#2a3656; --cell:#223052;
+  --accent:#f5a83a; --sieve:#5b9cf0; --lru:#f07b57; --fifo:#45c487; --clock:#d9ae2a; --hit:#5b9cf0; --miss:#f06a69; --tie:#6d7180; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1526; --panel:#16203a; --ink:#e8ecf4; --muted:#9aa6bb; --line:#2a3656; --cell:#223052;
+  --accent:#f5a83a; --sieve:#5b9cf0; --lru:#f07b57; --fifo:#45c487; --clock:#d9ae2a; --hit:#5b9cf0; --miss:#f06a69; --tie:#6d7180; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+header h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,5vw,48px);margin:4px 0 6px;text-wrap:balance;letter-spacing:-.01em}
+.eyebrow{font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+header p{color:var(--muted);max-width:68ch;margin:0}
+nav.tabs{display:flex;gap:8px;flex-wrap:wrap}
+nav.tabs button{font:600 14px var(--body);padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+nav.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+section.bench{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:18px;min-width:0}
+section.bench h2{font-family:var(--display);font-weight:600;font-size:26px;margin:0}
+.lede{color:var(--muted);margin:0;max-width:72ch}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.controls label{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center}
+button.btn{font:600 14px var(--body);padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--cell);color:var(--ink);cursor:pointer}
+button.btn.primary{background:var(--accent);border-color:var(--accent);color:#1b1300}
+button.btn:focus-visible,nav.tabs button:focus-visible,.keys button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+select,input[type=text]{font:500 14px var(--body);padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+input[type=range]{accent-color:var(--accent)}
+.mono{font-family:var(--mono)}
+.keys{display:flex;flex-wrap:wrap;gap:6px}
+.keys button{font:600 15px var(--mono);width:38px;height:38px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.tape{display:flex;gap:4px;flex-wrap:wrap;font-family:var(--mono);font-size:14px}
+.tape span{padding:2px 7px;border-radius:5px;background:var(--cell);color:var(--muted)}
+.tape span.now{background:var(--accent);color:#1b1300;font-weight:600}
+.tape span.done{opacity:.55}
+.algos{display:grid;grid-template-columns:1fr;gap:14px}
+.algo{border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:120px 1fr 150px;gap:14px;align-items:center;min-width:0}
+.algo .name{font:600 18px var(--display)}
+.algo .name small{display:block;font:400 12px var(--body);color:var(--muted)}
+.queue{display:flex;gap:6px;align-items:flex-end;min-height:84px;overflow-x:auto;padding-bottom:4px}
+.slot{position:relative;width:52px;flex:0 0 52px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.slot .box{width:52px;height:52px;border-radius:8px;background:var(--cell);display:grid;place-items:center;font:600 20px var(--mono);transition:background .25s,transform .25s}
+.slot .box.v{background:var(--sieve);color:#fff}
+.slot .box.new{outline:3px solid var(--fifo);outline-offset:-3px}
+.slot .box.hitnow{transform:translateY(-6px);box-shadow:0 6px 14px -6px var(--hit)}
+.slot .meta{font:400 11px var(--mono);color:var(--muted);height:14px}
+.slot .hand{font:600 11px var(--mono);color:var(--accent);height:14px}
+.slot.empty .box{background:transparent;border:2px dashed var(--line)}
+.ends{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-family:var(--mono)}
+.score{text-align:right;font-variant-numeric:tabular-nums}
+.score .mr{font:800 26px var(--display)}
+.score .hm{font-size:12px;color:var(--muted)}
+.event{font-size:13px;min-height:20px}
+.event b.hit{color:var(--hit)} .event b.miss{color:var(--miss)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+.chart{width:100%;overflow-x:auto}
+.chart svg{display:block;width:100%;height:auto;min-width:560px}
+.chart text{fill:var(--muted);font-family:var(--mono);font-size:11px}
+.chart .grid{stroke:var(--line)}
+.chart .axis{stroke:var(--muted)}
+.row2{display:grid;grid-template-columns:2fr 1fr;gap:18px;align-items:start}
+.facts{display:flex;flex-direction:column;gap:12px}
+.fact{background:var(--cell);border-radius:10px;padding:12px 14px}
+.fact .big{font:800 30px var(--display);font-variant-numeric:tabular-nums}
+.fact .lbl{font-size:13px;color:var(--muted)}
+.note{font-size:12px;color:var(--muted)}
+@media (max-width:760px){.algo{grid-template-columns:1fr}.score{text-align:left}.row2{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">COL724 project · SIEVE cache-size study</div>
+    <h1>SIEVE Lab</h1>
+    <p>Three live instruments for the presentation: watch SIEVE and LRU make eviction decisions step by step, race four algorithms on a synthetic web workload, and explore our 720 real simulation results.</p>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="t-step" aria-selected="true" data-p="step">1 · Step through</button>
+    <button role="tab" id="t-race" aria-selected="false" data-p="race">2 · Live race</button>
+    <button role="tab" id="t-real" aria-selected="false" data-p="real">3 · Our results</button>
+  </nav>
+
+  <!-- ============ 1 STEP ============ -->
+  <section class="bench" id="p-step">
+    <h2>Step through: SIEVE vs LRU vs FIFO, one request at a time</h2>
+    <p class="lede">Each request is a hit if the key is already cached, otherwise a miss that may force an eviction. Blue boxes have SIEVE's <span class="mono">visited</span> bit set. The amber <span class="mono">hand</span> is where SIEVE's next eviction search starts.</p>
+    <div class="controls">
+      <label for="preset">Trace
+        <select id="preset">
+          <option value="A B C D A B E A F B G A H B I A">Popular A,B + one-hit wonders</option>
+          <option value="A B C D E A B C D E A B C D E">Loop larger than cache</option>
+          <option value="A B A C A D A E A F A G">One hot key</option>
+        </select></label>
+      <label for="csize">Cache size <input type="range" id="csize" min="3" max="7" value="4"><span id="csizev" class="mono">4</span></label>
+      <button class="btn primary" id="next">Next request ▸</button>
+      <button class="btn" id="play">Play</button>
+      <button class="btn" id="reset">Reset</button>
+    </div>
+    <div class="controls"><span class="note">Or send your own request:</span><div class="keys" id="keys"></div></div>
+    <div class="tape" id="tape"></div>
+    <div class="algos" id="algos"></div>
+    <div class="legend"><span><i style="background:var(--sieve)"></i>visited = 1 (SIEVE)</span><span><i style="background:var(--cell);outline:3px solid var(--fifo);outline-offset:-3px"></i>just inserted</span><span>left = head (newest) · right = tail</span></div>
+  </section>
+
+  <!-- ============ 2 RACE ============ -->
+  <section class="bench" id="p-race" hidden>
+    <h2>Live race: a mini version of our experiment in your browser</h2>
+    <p class="lede">Generates a web-like workload: a few popular objects requested often (Zipf distribution) plus one-hit wonders requested once. All four algorithms replay the same trace at 14 cache sizes, from 0.1% to 80% of the unique objects.</p>
+    <div class="controls">
+      <label for="alpha">Popularity skew (Zipf α) <input type="range" id="alpha" min="0.5" max="1.3" step="0.05" value="0.9"><span id="alphav" class="mono">0.90</span></label>
+      <label for="ohw">One-hit wonders <input type="range" id="ohw" min="0" max="60" step="5" value="30"><span id="ohwv" class="mono">30%</span></label>
+      <label for="scan">Scan burst <input type="range" id="scan" min="0" max="30" step="5" value="0"><span id="scanv" class="mono">0%</span></label>
+      <button class="btn primary" id="run">Run simulation</button>
+      <span class="note mono" id="racestat"></span>
+    </div>
+    <div class="row2">
+      <div>
+        <div class="legend" id="raceleg"></div>
+        <div class="chart" id="racechart"></div>
+        <div class="chart" id="raceimp"></div>
+      </div>
+      <div class="facts" id="racefacts"></div>
+    </div>
+    <p class="note">Try it: raise one-hit wonders and SIEVE's lead grows (quick demotion). Add a scan burst and the lead shrinks: SIEVE is not scan-resistant, a limitation the paper itself lists.</p>
+  </section>
+
+  <!-- ============ 3 REAL ============ -->
+  <section class="bench" id="p-real" hidden>
+    <h2>Our results: 9 production traces, 720 libCacheSim runs</h2>
+    <p class="lede">Real numbers from <span class="mono">results/sieve_vs_lru.csv</span>. Pick a trace to see its miss-ratio curve and where SIEVE wins, ties (within ±1%) or loses against LRU.</p>
+    <div class="controls">
+      <label for="trace">Trace <select id="trace"></select></label>
+      <label><input type="checkbox" id="showall" checked> show FIFO and CLOCK</label>
+    </div>
+    <div class="row2">
+      <div>
+        <div class="legend" id="realleg"></div>
+        <div class="chart" id="realchart"></div>
+        <div class="chart" id="realstrip"></div>
+      </div>
+      <div class="facts" id="realfacts"></div>
+    </div>
+  </section>
+</div>
+
+<script>
+const DATA = {"meta_reag":{"ds":"MetaCDN","f":[0.0001,0.0002,0.0005,0.001,0.002,0.003,0.005,0.0075,0.01,0.02,0.03,0.05,0.075,0.1,0.15,0.2,0.3,0.4,0.6,0.8],"Sieve":[0.4742,0.4603,0.4411,0.4269,0.4128,0.4047,0.3942,0.3858,0.3794,0.3634,0.3536,0.3402,0.3291,0.3213,0.3109,0.3019,0.2934,0.2836,0.2739,0.2701],"LRU":[0.4787,0.467,0.4498,0.4354,0.4199,0.4105,0.3988,0.3898,0.3832,0.3669,0.357,0.3443,0.3339,0.3261,0.3129,0.303,0.2905,0.2827,0.2733,0.2697],"FIFO":[0.486,0.4734,0.4561,0.4422,0.4272,0.418,0.4065,0.3974,0.3907,0.3741,0.3641,0.3513,0.3409,0.3337,0.3207,0.312,0.2997,0.2917,0.2812,0.2735],"Clock":[0.4775,0.4658,0.4486,0.434,0.4186,0.4092,0.3978,0.3888,0.3824,0.3664,0.3568,0.3441,0.3335,0.3253,0.3134,0.3035,0.2916,0.2834,0.2739,0.2701]},"meta_rnha":{"ds":"MetaCDN","f":[0.0001,0.0002,0.0005,0.001,0.002,0.003,0.005,0.0075,0.01,0.02,0.03,0.05,0.075,0.1,0.15,0.2,0.3,0.4,0.6,0.8],"Sieve":[0.7128,0.6983,0.6776,0.6606,0.6423,0.6309,0.6153,0.6016,0.5908,0.5615,0.5435,0.5167,0.494,0.4772,0.4533,0.4355,0.414,0.3936,0.3734,0.3648],"LRU":[0.7093,0.6983,0.6829,0.6691,0.6527,0.6414,0.6252,0.6112,0.6001,0.5724,0.5552,0.5312,0.5098,0.4932,0.467,0.4438,0.416,0.395,0.3729,0.3644],"FIFO":[0.7162,0.7032,0.687,0.6736,0.6582,0.6477,0.6325,0.6192,0.609,0.5826,0.5654,0.5427,0.5227,0.5075,0.4834,0.462,0.4348,0.4156,0.3904,0.3733],"Clock":[0.7082,0.6973,0.6817,0.6676,0.6507,0.6392,0.6231,0.6091,0.598,0.5705,0.5535,0.5294,0.5078,0.4909,0.4645,0.4441,0.4147,0.395,0.3735,0.3648]},"meta_rprn":{"ds":"MetaCDN","f":[0.0001,0.0002,0.0005,0.001,0.002,0.003,0.005,0.0075,0.01,0.02,0.03,0.05,0.075,0.1,0.15,0.2,0.3,0.4,0.6,0.8],"Sieve":[0.6428,0.6245,0.6012,0.5823,0.5639,0.5531,0.539,0.5269,0.5177,0.4942,0.4799,0.4596,0.4419,0.4282,0.4076,0.3918,0.3707,0.3544,0.3375,0.3303],"LRU":[0.6431,0.6299,0.6114,0.5958,0.5784,0.567,0.5517,0.5393,0.53,0.5063,0.4914,0.4711,0.4535,0.44,0.4177,0.3977,0.3739,0.3563,0.3373,0.3301],"FIFO":[0.6508,0.6364,0.6178,0.6028,0.5861,0.5753,0.5609,0.5489,0.5398,0.5165,0.5017,0.4819,0.4645,0.4516,0.4307,0.4128,0.3898,0.3735,0.352,0.3373],"Clock":[0.6414,0.6281,0.6094,0.5936,0.5758,0.5643,0.5491,0.5367,0.5275,0.504,0.4892,0.4692,0.4518,0.438,0.4158,0.3975,0.3726,0.3558,0.3376,0.3303]},"cluster10":{"ds":"Twitter","f":[0.0001,0.0002,0.0005,0.001,0.002,0.003,0.005,0.0075,0.01,0.02,0.03,0.05,0.075,0.1,0.15,0.2,0.3,0.4,0.6,0.8],"Sieve":[0.5001,0.5,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999],"LRU":[0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999],"FIFO":[0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999],"Clock":[0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999,0.4999]},"cluster26":{"ds":"Twitter","f":[0.0001,0.0002,0.0005,0.001,0.002,0.003,0.005,0.0075,0.01,0.02,0.03,0.05,0.075,0.1,0.15,0.2,0.3,0.4,0.6,0.8],"Sieve":[0.5506,0.5214,0.3093,0.1014,0.082,0.0812,0.0806,0.0801,0.0798,0.0791,0.079,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789],"LRU":[0.526,0.5105,0.4813,0.0959,0.0803,0.08,0.08,0.0798,0.0796,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789],"FIFO":[0.529,0.5142,0.3371,0.112,0.0892,0.0846,0.0821,0.0812,0.0806,0.0798,0.0795,0.0793,0.0791,0.0791,0.079,0.0789,0.0789,0.0789,0.0789,0.0789],"Clock":[0.529,0.5127,0.3466,0.0963,0.081,0.0801,0.08,0.0798,0.0796,0.0792,0.079,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789,0.0789]},"cluster45":{"ds":"Twitter","f":[0.0001,0.0002,0.0005,0.001,0.002,0.003,0.005,0.0075,0.01,0.02,0.03,0.05,0.075,0.1,0.15,0.2,0.3,0.4,0.6,0.8],"Sieve":[0.5623,0.5474,0.5262,0.505,0.4814,0.4689,0.4546,0.4433,0.4351,0.4173,0.4076,0.3951,0.3846,0.3764,0.3644,0.355,0.3384,0.3268,0.3076,0.2977],"LRU":[0.5656,0.551,0.5323,0.5163,0.4922,0.4799,0.4637,0.4493,0.4402,0.4213,0.4118,0.3999,0.3899,0.3821,0.3696,0.3583,0.3418,0.3282,0.3079,0.2975],"FIFO":[0.5725,0.559,0.5406,0.5249,0.5043,0.4922,0.4768,0.4626,0.4531,0.4334,0.4231,0.4102,0.3996,0.3916,0.379,0.3677,0.3511,0.3367,0.3151,0.3015],"Clock":[0.5663,0.5527,0.5329,0.5154,0.492,0.4794,0.4638,0.4508,0.4416,0.4224,0.4125,0.4006,0.3905,0.3828,0.3699,0.3596,0.3424,0.3285,0.3091,0.2977]},"cluster50":{"ds":"Twitter","f":[0.0001,0.0002,0.0005,0.001,0.002,0.003,0.005,0.0075,0.01,0.02,0.03,0.05,0.075,0.1,0.15,0.2,0.3,0.4,0.6,0.8],"Sieve":[0.923,0.8805,0.8215,0.7816,0.7393,0.7025,0.6421,0.587,0.5471,0.4544,0.3819,0.2885,0.2249,0.1875,0.1453,0.1203,0.0792,0.0533,0.0285,0.0207],"LRU":[0.7417,0.7224,0.7208,0.7191,0.7154,0.7102,0.6672,0.6069,0.5683,0.4495,0.3659,0.279,0.2179,0.1828,0.1436,0.1182,0.0835,0.0568,0.0291,0.0205],"FIFO":[0.7314,0.7226,0.721,0.7194,0.7161,0.7115,0.6728,0.6266,0.5951,0.4746,0.402,0.3156,0.254,0.2172,0.1724,0.14,0.1029,0.075,0.0432,0.0275],"Clock":[0.7547,0.7229,0.7209,0.7193,0.7154,0.7038,0.6606,0.6051,0.5638,0.4649,0.3789,0.2853,0.2225,0.1858,0.1449,0.1202,0.0847,0.059,0.0301,0.0208]},"cluster53":{"ds":"Twitter","f":[0.0001,0.0002,0.0005,0.001,0.002,0.003,0.005,0.0075,0.01,0.02,0.03,0.05,0.075,0.1,0.15,0.2,0.3,0.4,0.6,0.8],"Sieve":[0.6356,0.5667,0.4594,0.3598,0.2659,0.2253,0.1848,0.1575,0.1402,0.1042,0.087,0.0694,0.0584,0.0523,0.0448,0.0392,0.0332,0.0309,0.029,0.0282],"LRU":[0.6908,0.6218,0.5227,0.4452,0.2946,0.2415,0.1979,0.1676,0.1484,0.1097,0.0914,0.0722,0.0599,0.0531,0.0456,0.0385,0.0327,0.0302,0.0283,0.0279],"FIFO":[0.722,0.6573,0.5603,0.4877,0.3665,0.3042,0.2433,0.2037,0.1795,0.1323,0.1104,0.0874,0.0725,0.0638,0.0527,0.0461,0.039,0.035,0.0309,0.0297],"Clock":[0.6856,0.6176,0.5202,0.4373,0.2992,0.2417,0.1977,0.1679,0.1491,0.1109,0.0926,0.0734,0.0612,0.0543,0.0462,0.0411,0.0341,0.0312,0.0289,0.0282]},"wiki_2019t":{"ds":"Wikimedia","f":[0.0001,0.0002,0.0005,0.001,0.002,0.003,0.005,0.0075,0.01,0.02,0.03,0.05,0.075,0.1,0.15,0.2,0.3,0.4,0.6,0.8],"Sieve":[0.8786,0.8425,0.7797,0.7196,0.6484,0.6019,0.5386,0.4859,0.4482,0.3578,0.3074,0.2501,0.2109,0.1866,0.1575,0.1391,0.1171,0.1052,0.0943,0.0899],"LRU":[0.9255,0.8995,0.8489,0.7966,0.7311,0.6864,0.6231,0.5688,0.5288,0.4294,0.3728,0.3057,0.256,0.2238,0.1801,0.1542,0.1261,0.111,0.0958,0.0901],"FIFO":[0.9318,0.9078,0.862,0.8152,0.7568,0.7169,0.66,0.6106,0.5734,0.4787,0.4226,0.3535,0.3016,0.2672,0.2194,0.19,0.1545,0.1342,0.1102,0.1],"Clock":[0.9228,0.8957,0.843,0.7888,0.7213,0.6754,0.6111,0.5562,0.5161,0.4177,0.362,0.2961,0.2473,0.2152,0.174,0.1495,0.1227,0.1085,0.0947,0.0899]}};
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const COLORS = {SIEVE:'--sieve', LRU:'--lru', FIFO:'--fifo', CLOCK:'--clock'};
+
+/* ---------- cache implementations (shared by all benches) ---------- */
+class Node{constructor(k){this.k=k;this.v=0;this.prev=null;this.next=null;}}
+class DList{ // head = newest
+  constructor(){this.head=null;this.tail=null;}
+  pushHead(n){n.prev=null;n.next=this.head;if(this.head)this.head.prev=n;this.head=n;if(!this.tail)this.tail=n;}
+  remove(n){if(n.prev)n.prev.next=n.next;else this.head=n.next;if(n.next)n.next.prev=n.prev;else this.tail=n.prev;n.prev=n.next=null;}
+  keys(){const a=[];for(let n=this.head;n;n=n.next)a.push(n);return a;}
+}
+function makeCache(kind,cap){
+  const map=new Map(), L=new DList(); let hand=null;
+  function evict(){
+    if(kind==='FIFO'||kind==='LRU'){const o=L.tail;L.remove(o);map.delete(o.k);return o.k;}
+    if(kind==='CLOCK'){ // second chance: visited tail items are moved back to head
+      for(;;){const o=L.tail;if(o.v){o.v=0;L.remove(o);L.pushHead(o);}else{L.remove(o);map.delete(o.k);return o.k;}}
+    }
+    // SIEVE: hand walks tail -> head, survivors stay in place
+    let o=hand||L.tail;
+    while(o.v){o.v=0;o=o.prev||L.tail;}
+    hand=o.prev; L.remove(o); map.delete(o.k); return o.k;
+  }
+  return {
+    kind,cap,hits:0,misses:0,
+    get(k){
+      const n=map.get(k);
+      if(n){this.hits++; if(kind==='LRU'){L.remove(n);L.pushHead(n);} else n.v=1; return {hit:true};}
+      this.misses++; let ev=null;
+      if(map.size>=cap) ev=evict();
+      const m=new Node(k); map.set(k,m); L.pushHead(m); return {hit:false,ev};
+    },
+    list(){return L.keys();}, hand(){return hand||L.tail;}
+  };
+}
+
+/* ---------- tabs ---------- */
+document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  ['step','race','real'].forEach(p=>document.getElementById('p-'+p).hidden=p!==b.dataset.p);
+  if(b.dataset.p==='race'&&!raceDone)runRace();
+});
+
+/* ---------- 1 STEP ---------- */
+const STEP_ALGOS=[['SIEVE','one bit + hand'],['LRU','move to head on hit'],['FIFO','evict oldest']];
+let caches, tape, pos, playing=null, lastNew=null, lastHit=null, events={};
+function stepReset(){
+  const cap=+csize.value; csizev.textContent=cap;
+  caches=STEP_ALGOS.map(([k])=>makeCache(k,cap));
+  tape=preset.value.split(' '); pos=0; lastNew={}; lastHit={}; events={};
+  stopPlay(); drawStep();
+}
+function request(k){
+  caches.forEach(c=>{const r=c.get(k); lastNew[c.kind]=r.hit?null:k; lastHit[c.kind]=r.hit?k:null;
+    events[c.kind]=r.hit?`<b class="hit">HIT</b> ${k}${c.kind==='SIEVE'?' → set visited = 1, nothing moves':c.kind==='LRU'?' → moved to head':' → nothing changes'}`
+      :`<b class="miss">MISS</b> ${k}${r.ev?` → evicted <b>${r.ev}</b>`:' → free slot'}, inserted at head`;});
+  drawStep();
+}
+function drawStep(){
+  tapeEl.innerHTML=tape.map((k,i)=>`<span class="${i<pos?'done':i===pos?'now':''}">${k}</span>`).join('');
+  algosEl.innerHTML=caches.map((c,i)=>{
+    const nodes=c.list(), h=c.kind==='SIEVE'?c.hand():null; const slots=[];
+    for(let j=0;j<c.cap;j++){const n=nodes[j];
+      if(!n){slots.push(`<div class="slot empty"><div class="hand"></div><div class="box"></div><div class="meta"></div></div>`);continue;}
+      const cls=['box']; if(c.kind==='SIEVE'&&n.v)cls.push('v'); if(lastNew[c.kind]===n.k)cls.push('new'); if(lastHit[c.kind]===n.k)cls.push('hitnow');
+      slots.push(`<div class="slot"><div class="hand">${n===h?'▼ hand':''}</div><div class="${cls.join(' ')}">${n.k}</div><div class="meta">${c.kind==='SIEVE'?'v='+n.v:''}</div></div>`);}
+    const tot=c.hits+c.misses, mr=tot?(c.misses/tot*100).toFixed(0)+'%':'–';
+    return `<div class="algo"><div class="name" style="color:var(${COLORS[c.kind]})">${c.kind}<small>${STEP_ALGOS[i][1]}</small></div>
+      <div style="min-width:0"><div class="queue">${slots.join('')}</div><div class="event">${events[c.kind]||'&nbsp;'}</div></div>
+      <div class="score"><div class="mr">${mr}</div><div class="hm">miss ratio · ${c.hits} hits / ${c.misses} misses</div></div></div>`;}).join('');
+}
+function next(){if(pos>=tape.length){stopPlay();return;} request(tape[pos++]); drawStep();}
+function stopPlay(){if(playing){clearInterval(playing);playing=null;play.textContent='Play';}}
+const tapeEl=document.getElementById('tape'), algosEl=document.getElementById('algos');
+const csize=document.getElementById('csize'), csizev=document.getElementById('csizev'), preset=document.getElementById('preset');
+const play=document.getElementById('play');
+document.getElementById('next').onclick=next;
+document.getElementById('reset').onclick=stepReset;
+play.onclick=()=>{if(playing)stopPlay();else{playing=setInterval(next,900);play.textContent='Pause';}};
+csize.oninput=stepReset; preset.onchange=stepReset;
+document.getElementById('keys').innerHTML='ABCDEFGHIJ'.split('').map(k=>`<button data-k="${k}" aria-label="Request ${k}">${k}</button>`).join('');
+document.getElementById('keys').onclick=e=>{const k=e.target.dataset.k;if(k){tape.splice(pos,0,k);pos++;request(k);}};
+stepReset();
+
+/* ---------- charts ---------- */
+const FR_LABELS=f=>f>=0.01?(f*100).toFixed(f>=0.1?0:(f*100%1?1:0))+'%':(f*100).toFixed(f*100<0.1?2:1)+'%';
+function lineChart(el,{xs,series,ylab,ymin,ymax,zero,band,height=300}){
+  const W=760,H=height,ml=56,mr=16,mt=14,mb=40;
+  const lx=Math.log10, x0=lx(xs[0]), x1=lx(xs[xs.length-1]);
+  const X=v=>ml+(lx(v)-x0)/(x1-x0)*(W-ml-mr), Y=v=>mt+(1-(v-ymin)/(ymax-ymin))*(H-mt-mb);
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${ylab} by cache size">`;
+  const ticks=5; for(let i=0;i<=ticks;i++){const v=ymin+(ymax-ymin)*i/ticks;const y=Y(v);
+    s+=`<line class="grid" x1="${ml}" x2="${W-mr}" y1="${y}" y2="${y}"/><text x="${ml-8}" y="${y+4}" text-anchor="end">${(v*100).toFixed(Math.abs(ymax-ymin)<0.1?1:0)}%</text>`;}
+  if(band)s+=`<rect x="${ml}" width="${W-ml-mr}" y="${Y(band)}" height="${Y(-band)-Y(band)}" fill="${css('--tie')}" opacity=".35"/>`;
+  if(zero)s+=`<line class="axis" x1="${ml}" x2="${W-mr}" y1="${Y(0)}" y2="${Y(0)}"/>`;
+  [0.0001,0.001,0.01,0.1,1].forEach(t=>{if(t<xs[0]*0.99||t>xs[xs.length-1]*1.3)return;const x=Math.min(X(t),W-mr);
+    s+=`<line class="grid" x1="${x}" x2="${x}" y1="${mt}" y2="${H-mb}"/><text x="${x}" y="${H-mb+16}" text-anchor="middle">${FR_LABELS(t)}</text>`;});
+  s+=`<text x="${(W+ml)/2}" y="${H-6}" text-anchor="middle">cache size (% of unique objects)</text>`;
+  s+=`<text transform="translate(13 ${(H-mb+mt)/2}) rotate(-90)" text-anchor="middle">${ylab}</text>`;
+  series.forEach(se=>{const pts=xs.map((x,i)=>se.ys[i]==null?null:[X(x),Y(se.ys[i])]).filter(Boolean);
+    s+=`<polyline fill="none" stroke="${se.color}" stroke-width="${se.w||2.5}" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
+    pts.forEach((p,i)=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="${se.w>3?4:3}" fill="${se.pcol?se.pcol[i]:se.color}"><title>${se.name}: ${FR_LABELS(xs[i])} → ${(se.ys[i]*100).toFixed(2)}%</title></circle>`);});
+  el.innerHTML=s+'</svg>';
+}
+const legend=(el,names)=>el.innerHTML=names.map(n=>`<span><i style="background:var(${COLORS[n]})"></i>${n}</span>`).join('');
+const outcome=imp=>imp>0.01?'win':imp<-0.01?'lose':'tie';
+const OCOL={win:'--sieve',tie:'--tie',lose:'--miss'};
+
+/* ---------- 2 RACE ---------- */
+let raceDone=false;
+const RACE_FR=[0.001,0.002,0.005,0.01,0.02,0.03,0.05,0.075,0.1,0.15,0.2,0.3,0.5,0.8];
+function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function genTrace(alpha,ohw,scan){
+  const r=rng(42), N=4000, R=120000, cdf=[]; let z=0;
+  for(let i=1;i<=N;i++){z+=1/Math.pow(i,alpha);cdf.push(z);} for(let i=0;i<N;i++)cdf[i]/=z;
+  const t=new Int32Array(R); let fresh=1e6;
+  const scanStart=Math.floor(R*0.5), scanLen=Math.floor(R*scan);
+  for(let i=0;i<R;i++){
+    if(i>=scanStart&&i<scanStart+scanLen){t[i]=2e6+(i-scanStart)%3000;continue;}
+    if(r()<ohw){t[i]=fresh++;continue;}
+    const u=r(); let lo=0,hi=N-1; while(lo<hi){const m=(lo+hi)>>1; if(cdf[m]<u)lo=m+1; else hi=m;} t[i]=lo;
+  }
+  return t;
+}
+function runRace(){
+  const a=+alpha.value, o=+ohw.value/100, sc=+scan.value/100;
+  racestat.textContent='simulating…';
+  setTimeout(()=>{
+    const t0=performance.now(), tr=genTrace(a,o,sc), uniq=new Set(tr).size;
+    const res={}; ['SIEVE','LRU','FIFO','CLOCK'].forEach(k=>res[k]=RACE_FR.map(f=>{
+      const c=makeCache(k,Math.max(2,Math.round(f*uniq))); for(let i=0;i<tr.length;i++)c.get(tr[i]); return c.misses/tr.length;}));
+    const ms=Math.round(performance.now()-t0);
+    racestat.textContent=`${tr.length.toLocaleString()} requests · ${uniq.toLocaleString()} unique · 56 simulations in ${ms} ms`;
+    const all=Object.values(res).flat();
+    legend(raceleg,['SIEVE','LRU','FIFO','CLOCK']);
+    lineChart(racechart,{xs:RACE_FR,ylab:'miss ratio',ymin:Math.max(0,Math.floor(Math.min(...all)*20)/20),ymax:Math.min(1,Math.ceil(Math.max(...all)*20)/20),
+      series:['FIFO','CLOCK','LRU','SIEVE'].map(k=>({name:k,ys:res[k],color:css(COLORS[k]),w:k==='SIEVE'?3.5:2.2}))});
+    const imp=RACE_FR.map((f,i)=>(res.LRU[i]-res.SIEVE[i])/res.LRU[i]);
+    const lim=Math.max(0.05,Math.ceil(Math.max(...imp.map(Math.abs))*20)/20);
+    lineChart(raceimp,{xs:RACE_FR,ylab:'SIEVE vs LRU',ymin:-lim,ymax:lim,zero:true,band:0.01,height:220,
+      series:[{name:'improvement',ys:imp,color:css('--ink'),w:3.5,pcol:imp.map(v=>css(OCOL[outcome(v)]))}]});
+    const best=imp.indexOf(Math.max(...imp)), w=imp.filter(v=>v>0.01).length, l=imp.filter(v=>v<-0.01).length;
+    racefacts.innerHTML=`<div class="fact"><div class="big" style="color:var(--sieve)">${(imp[best]*100).toFixed(1)}%</div><div class="lbl">best SIEVE reduction in misses vs LRU, at ${FR_LABELS(RACE_FR[best])} cache</div></div>
+      <div class="fact"><div class="big">${w} / ${l}</div><div class="lbl">sizes where SIEVE wins / loses (of 14, ±1% = tie)</div></div>
+      <div class="fact"><div class="lbl">Same rules as our real study: improvement = (LRU − SIEVE) ÷ LRU, gray band = tie.</div></div>`;
+    raceDone=true;
+  },20);
+}
+const alpha=document.getElementById('alpha'),ohw=document.getElementById('ohw'),scan=document.getElementById('scan');
+const racestat=document.getElementById('racestat'),racechart=document.getElementById('racechart'),raceimp=document.getElementById('raceimp'),racefacts=document.getElementById('racefacts'),raceleg=document.getElementById('raceleg');
+alpha.oninput=()=>alphav.textContent=(+alpha.value).toFixed(2);
+ohw.oninput=()=>ohwv.textContent=ohw.value+'%';
+scan.oninput=()=>scanv.textContent=scan.value+'%';
+document.getElementById('run').onclick=runRace;
+
+/* ---------- 3 REAL ---------- */
+const traceSel=document.getElementById('trace'), showall=document.getElementById('showall');
+traceSel.innerHTML=Object.entries(DATA).map(([k,v])=>`<option value="${k}">${k} (${v.ds})</option>`).join('');
+traceSel.value='wiki_2019t';
+function drawReal(){
+  const d=DATA[traceSel.value], names=showall.checked?['FIFO','CLOCK','LRU','SIEVE']:['LRU','SIEVE'];
+  const key={SIEVE:'Sieve',LRU:'LRU',FIFO:'FIFO',CLOCK:'Clock'};
+  const all=names.flatMap(n=>d[key[n]]); let lo=Math.min(...all), hi=Math.max(...all); const pad=(hi-lo)*0.08||0.001;
+  legend(realleg,names.slice().reverse());
+  lineChart(realchart,{xs:d.f,ylab:'miss ratio',ymin:Math.max(0,lo-pad),ymax:Math.min(1,hi+pad),
+    series:names.map(n=>({name:n,ys:d[key[n]],color:css(COLORS[n]),w:n==='SIEVE'?3.5:2.2}))});
+  const imp=d.f.map((f,i)=>(d.LRU[i]-d.Sieve[i])/d.LRU[i]);
+  const lim=Math.max(0.05,Math.ceil(Math.max(...imp.map(Math.abs))*20)/20);
+  lineChart(realstrip,{xs:d.f,ylab:'SIEVE vs LRU',ymin:-lim,ymax:lim,zero:true,band:0.01,height:220,
+    series:[{name:'improvement',ys:imp,color:css('--ink'),w:3.5,pcol:imp.map(v=>css(OCOL[outcome(v)]))}]});
+  const oc=imp.map(outcome), best=imp.indexOf(Math.max(...imp)), worst=imp.indexOf(Math.min(...imp));
+  const wins=d.f.filter((f,i)=>oc[i]==='win');
+  realfacts.innerHTML=`<div class="fact"><div class="big"><span style="color:var(--sieve)">${oc.filter(x=>x==='win').length}</span> · <span style="color:var(--muted)">${oc.filter(x=>x==='tie').length}</span> · <span style="color:var(--miss)">${oc.filter(x=>x==='lose').length}</span></div><div class="lbl">sizes SIEVE wins · ties · loses (of 20)</div></div>
+    <div class="fact"><div class="big" style="color:var(--sieve)">${(imp[best]*100).toFixed(1)}%</div><div class="lbl">best reduction in misses, at ${FR_LABELS(d.f[best])}</div></div>
+    ${imp[worst]<-0.01?`<div class="fact"><div class="big" style="color:var(--miss)">${(imp[worst]*100).toFixed(1)}%</div><div class="lbl">worst case vs LRU, at ${FR_LABELS(d.f[worst])}</div></div>`:''}
+    <div class="fact"><div class="lbl">${wins.length?`SIEVE wins from ${FR_LABELS(wins[0])} to ${FR_LABELS(wins[wins.length-1])}`:'SIEVE never beats LRU by more than 1% on this trace'}</div></div>`;
+}
+const realchart=document.getElementById('realchart'),realstrip=document.getElementById('realstrip'),realfacts=document.getElementById('realfacts'),realleg=document.getElementById('realleg');
+traceSel.onchange=drawReal; showall.onchange=drawReal; drawReal();
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{drawReal();if(raceDone)runRace();});
+</script>

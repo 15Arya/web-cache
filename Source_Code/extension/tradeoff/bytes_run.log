@@ -1,0 +1,42 @@
+[Twitter] cluster26
+[Twitter] cluster10
+  LRU          13.1s
+  SIEVE        13.9s
+  SIEVE-AD     21.9s
+  LRU-eq       14.4s
+[Twitter] cluster50
+  LRU          12.4s
+  SIEVE        12.2s
+  SIEVE-AD     13.6s
+  LRU-eq       13.7s
+[Twitter] cluster53
+  LRU          15.8s
+  SIEVE        15.5s
+  SIEVE-AD     17.7s
+  LRU-eq       17.8s
+[Twitter] cluster45
+  LRU          21.1s
+  SIEVE        22.9s
+  SIEVE-AD     38.4s
+  LRU-eq       23.8s
+[MetaCDN] meta_reag
+  LRU          72.0s
+  SIEVE        67.2s
+  SIEVE-AD    118.9s
+  LRU-eq       67.4s
+[MetaCDN] meta_rprn
+  LRU         189.5s
+  SIEVE       170.9s
+  SIEVE-AD    291.6s
+  LRU-eq      170.0s
+[MetaCDN] meta_rnha
+  LRU         202.6s
+  SIEVE       188.2s
+  SIEVE-AD    321.9s
+  LRU-eq      221.3s
+[Wikimedia] wiki_2019t
+  LRU         395.0s
+  SIEVE       322.6s
+  SIEVE-AD    544.6s
+  LRU-eq      382.9s
+wrote 360 rows

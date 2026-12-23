@@ -1,0 +1,110 @@
+Which traffic properties predict SIEVE-AD's gain over LRU (equal memory)?
+
+Per-trace statistics (whole trace):
+  trace          requests     objects one-hit objs   mean size one-hit obj size reused obj size popular req size popular req share
+  cluster10      13916365     6956791         0.1%          22               22              22               22              0.0%
+  cluster26      15519097     1223790         0.1%         155              272             128              162             69.7%
+  cluster45      22288116     6548645        37.3%          51               60              34               67             38.7%
+  cluster50      13983364      265490         6.4%       18727            31713           15240            18873             96.7%
+  cluster53      26142189      726445         9.5%        6998              459            1592             7433             93.5%
+  meta_reag      45623306    12262537        61.4%    27574030          9546990        11925724         39353519             56.1%
+  meta_rnha      96680668    35040280        60.5%    46451719          5374832         9977724         83715072             38.8%
+  meta_rprn      88470732    29030282        62.4%    41825390         15900182        15628734         65955390             43.3%
+  wiki_2019t    207646002    18394481        55.7%       33375            24054           22514            35365             84.5%
+  (popular = objects requested at least 10 times; their request-weighted mean size)
+
+Model check: estimated vs simulated LRU miss ratio, Spearman 1.000, median abs error 0.001, 90th pct 0.003
+
+Spearman correlation with the gain (object-count caches, 180 points):
+  feature       SIEVE-AD vs LRU-eq  SIEVE vs LRU  AD vs SIEVE
+  s2                         -0.34         -0.26        -0.29
+  h2                         -0.44         -0.35        -0.43
+  hk                         -0.03         -0.03         0.07
+  ghost_reach                 0.33          0.34         0.35
+  ohw                         0.47          0.40         0.35
+  log_size                    0.43          0.29         0.45
+  LRU                         0.25          0.21         0.15
+
+Depth-2 tree on ['s2', 'LRU', 'ohw', 'log_size'], leave-one-trace-out:
+  accuracy 52.2% (always guessing the commonest class: 52.2%); predicted win but lost: 6; missed wins: 15
+  tree fitted on all points:
+    |--- log_size <= 3.02
+    |   |--- s2 <= 0.31
+    |   |   |--- class: tie
+    |   |--- s2 >  0.31
+    |   |   |--- class: tie
+    |--- log_size >  3.02
+    |   |--- LRU <= 0.40
+    |   |   |--- class: win
+    |   |--- LRU >  0.40
+    |   |   |--- class: win
+
+Gain by s2 band (share of LRU hits that are an object's 2nd request):
+  object-count caches:
+    s2 (0.0, 0.1]   n= 80  mean gain +4.33%  W/T/L  44/ 25/ 11  worst -9.41%  traces cluster26,cluster50,cluster53,meta_reag,wiki_2019t
+    s2 (0.1, 0.2]   n= 57  mean gain +1.92%  W/T/L  45/  9/  3  worst -3.87%  traces cluster26,meta_reag,meta_rnha,meta_rprn
+    s2 (0.2, 0.3]   n= 20  mean gain +0.59%  W/T/L   4/ 14/  2  worst -1.09%  traces cluster45,meta_rnha
+    s2 (0.3, 0.5]   n=  3  mean gain +0.72%  W/T/L   1/  2/  0  worst +0.55%  traces cluster45
+    s2 (0.5, 1.0]   n= 20  mean gain -0.00%  W/T/L   0/ 20/  0  worst -0.04%  traces cluster10
+  byte-limited caches:
+    s2 (0.0, 0.1]   n= 40  mean gain +6.14%  W/T/L  28/  9/  3  worst -9.81%  traces cluster26,cluster50,cluster53,meta_reag,wiki_2019t
+    s2 (0.1, 0.2]   n= 29  mean gain -1.15%  W/T/L   0/ 15/ 14  worst -3.71%  traces cluster26,meta_reag,meta_rnha,meta_rprn
+    s2 (0.2, 0.3]   n= 10  mean gain +1.22%  W/T/L   8/  1/  1  worst -4.94%  traces cluster45,meta_rnha
+    s2 (0.3, 0.5]   n=  1  mean gain +1.28%  W/T/L   1/  0/  0  worst +1.28%  traces cluster45
+    s2 (0.5, 1.0]   n= 10  mean gain +0.00%  W/T/L   0/ 10/  0  worst +0.00%  traces cluster10
+
+Gain by one-hit-wonder share (objects requested only once):
+  object-count caches:
+    OHW (0.0, 0.3]  n= 80  mean gain +1.21%  W/T/L  22/ 44/ 14  worst -9.41%  traces cluster10,cluster26,cluster50,cluster53
+    OHW (0.3, 1.0]  n=100  mean gain +3.72%  W/T/L  72/ 26/  2  worst -1.09%  traces cluster45,meta_reag,meta_rnha,meta_rprn,wiki_2019t
+  byte-limited caches:
+    OHW (0.0, 0.3]  n= 40  mean gain +3.21%  W/T/L  18/ 18/  4  worst -9.81%  traces cluster10,cluster26,cluster50,cluster53
+    OHW (0.3, 1.0]  n= 50  mean gain +1.95%  W/T/L  19/ 17/ 14  worst -4.94%  traces cluster45,meta_reag,meta_rnha,meta_rprn,wiki_2019t
+
+  object-count: SIEVE-AD's gain over LRU vs SIEVE's gain over LRU, Spearman 0.91; points where SIEVE loses >1% to LRU: 22, SIEVE-AD still loses >1% at 13 of them
+  byte-limited: SIEVE-AD's gain over LRU vs SIEVE's gain over LRU, Spearman 0.85; points where SIEVE loses >1% to LRU: 27, SIEVE-AD still loses >1% at 16 of them
+
+Size check, traces with many one-hit objects (OHW > 30%): size ratio = popular-request
+mean size / one-hit object mean size. SIEVE's win is evicting one-hit objects fast; in a
+byte-limited cache that frees little space when one-hit objects are small.
+  trace          OHW size ratio  gain, object caches  gain, byte caches
+  cluster45    37.3%        1.1               +0.66%             +1.84%
+  wiki_2019t   55.7%        1.5              +11.69%            +11.56%
+  meta_reag    61.4%        4.1               +1.51%             -0.79%
+  meta_rprn    62.4%        4.1               +2.56%             -0.78%
+  meta_rnha    60.5%       15.6               +2.18%             -2.09%
+
+Gain by LRU miss ratio (how small the cache is for the workload):
+  object-count caches:
+    LRU miss (0.0, 0.1]   n= 33  mean gain +0.30%  W/T/L   8/ 18/  7  worst -6.25%
+    LRU miss (0.1, 0.3]   n= 22  mean gain +5.83%  W/T/L  12/ 10/  0  worst -0.88%
+    LRU miss (0.3, 0.5]   n= 75  mean gain +2.03%  W/T/L  35/ 37/  3  worst -3.70%
+    LRU miss (0.5, 0.7]   n= 38  mean gain +4.10%  W/T/L  33/  3/  2  worst -3.87%
+    LRU miss (0.7, 1.0]   n= 12  mean gain +1.93%  W/T/L   6/  2/  4  worst -9.41%
+  byte-limited caches:
+    LRU miss (0.0, 0.1]   n= 11  mean gain +1.34%  W/T/L   3/  7/  1  worst -4.93%
+    LRU miss (0.1, 0.3]   n= 11  mean gain +5.35%  W/T/L   9/  0/  2  worst -9.81%
+    LRU miss (0.3, 0.5]   n= 39  mean gain +1.15%  W/T/L  11/ 18/ 10  worst -4.94%
+    LRU miss (0.5, 0.7]   n= 23  mean gain +3.75%  W/T/L  10/  9/  4  worst -2.23%
+    LRU miss (0.7, 1.0]   n=  6  mean gain +3.58%  W/T/L   4/  1/  1  worst -2.79%
+
+Per trace (object-count caches): mean s2 over sizes, gain mean / worst / best:
+  cluster10   s2 1.00  OHW  0.1%  gain -0.00% -0.04% +0.00%   SIEVE vs LRU -0.00%
+  cluster26   s2 0.09  OHW  0.1%  gain -1.00% -6.25% +0.00%   SIEVE vs LRU +0.89%
+  cluster45   s2 0.27  OHW 37.3%  gain +0.66% -1.09% +1.97%   SIEVE vs LRU +1.17%
+  cluster50   s2 0.03  OHW  6.4%  gain +0.34% -9.41% +6.01%   SIEVE vs LRU -3.28%
+  cluster53   s2 0.03  OHW  9.5%  gain +5.52% -2.12% +20.76%   SIEVE vs LRU +4.65%
+  meta_reag   s2 0.11  OHW 61.4%  gain +1.51% -0.22% +2.43%   SIEVE vs LRU +0.89%
+  meta_rnha   s2 0.19  OHW 60.5%  gain +2.18% -0.11% +4.60%   SIEVE vs LRU +1.40%
+  meta_rprn   s2 0.14  OHW 62.4%  gain +2.56% -0.06% +4.43%   SIEVE vs LRU +1.72%
+  wiki_2019t  s2 0.02  OHW 55.7%  gain +11.69% +0.22% +18.48%   SIEVE vs LRU +10.97%
+Per trace (byte-limited caches):
+  cluster10   s2 1.00  gain +0.00% +0.00% +0.00%   SIEVE vs LRU +0.00%
+  cluster26   s2 0.09  gain -1.77% -9.81% +0.00%   SIEVE vs LRU +2.45%
+  cluster45   s2 0.27  gain +1.84% +0.81% +2.74%   SIEVE vs LRU +2.88%
+  cluster50   s2 0.03  gain +7.62% -2.79% +18.20%   SIEVE vs LRU +7.16%
+  cluster53   s2 0.03  gain +7.00% +2.51% +17.35%   SIEVE vs LRU +5.33%
+  meta_reag   s2 0.11  gain -0.79% -1.56% -0.14%   SIEVE vs LRU -1.42%
+  meta_rnha   s2 0.19  gain -2.09% -4.94% -0.91%   SIEVE vs LRU -2.72%
+  meta_rprn   s2 0.14  gain -0.78% -1.35% -0.21%   SIEVE vs LRU -1.47%
+  wiki_2019t  s2 0.02  gain +11.56% +5.84% +18.26%   SIEVE vs LRU +11.11%

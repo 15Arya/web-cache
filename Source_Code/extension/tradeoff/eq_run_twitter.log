@@ -1,0 +1,36 @@
+[Twitter] cluster26
+  SIEVE-eq-r0.05-G16      38.2s
+  SIEVE-eq-r0.1-G16       23.1s
+  SIEVE-eq-r0.25-G16      23.5s
+  SIEVE-eq-r0.5-G16       26.2s
+  SIEVE-eq-r1.0-G16       32.0s
+  SIEVE-eq-r1.0-G32       25.6s
+[Twitter] cluster10
+  SIEVE-eq-r0.05-G16      42.4s
+  SIEVE-eq-r0.1-G16       49.5s
+  SIEVE-eq-r0.25-G16      47.6s
+  SIEVE-eq-r0.5-G16       46.6s
+  SIEVE-eq-r1.0-G16       45.5s
+  SIEVE-eq-r1.0-G32       62.4s
+[Twitter] cluster50
+  SIEVE-eq-r0.05-G16      52.8s
+  SIEVE-eq-r0.1-G16       38.7s
+  SIEVE-eq-r0.25-G16      46.3s
+  SIEVE-eq-r0.5-G16       31.4s
+  SIEVE-eq-r1.0-G16       54.8s
+  SIEVE-eq-r1.0-G32       28.5s
+[Twitter] cluster53
+  SIEVE-eq-r0.05-G16      55.4s
+  SIEVE-eq-r0.1-G16       53.9s
+  SIEVE-eq-r0.25-G16      37.0s
+  SIEVE-eq-r0.5-G16       37.5s
+  SIEVE-eq-r1.0-G16       38.1s
+  SIEVE-eq-r1.0-G32       42.8s
+[Twitter] cluster45
+  SIEVE-eq-r0.05-G16      49.8s
+  SIEVE-eq-r0.1-G16       51.7s
+  SIEVE-eq-r0.25-G16      53.1s
+  SIEVE-eq-r0.5-G16       47.3s
+  SIEVE-eq-r1.0-G16       50.2s
+  SIEVE-eq-r1.0-G32       52.9s
+wrote 1580 rows -> /mnt/d/IIT/Sem 1/ACN_COL7254/Project/ACN_Project_Code/versions/v2_sieve_ad/extension/tradeoff/results/tradeoff_miss_ratios.csv

@@ -1,0 +1,46 @@
+[Twitter] cluster26
+  SIEVE-AD-r0.05          31.2s
+  SIEVE-AD-r0.1           23.2s
+  SIEVE-AD-r0.25          20.6s
+  SIEVE-AD-r0.5           23.5s
+[Twitter] cluster10
+  SIEVE-AD-r0.05          52.8s
+  SIEVE-AD-r0.1           42.0s
+  SIEVE-AD-r0.25          56.4s
+  SIEVE-AD-r0.5           51.1s
+[Twitter] cluster50
+  SIEVE-AD-r0.05          38.1s
+  SIEVE-AD-r0.1           33.0s
+  SIEVE-AD-r0.25          40.0s
+  SIEVE-AD-r0.5           40.8s
+[Twitter] cluster53
+  SIEVE-AD-r0.05          44.7s
+  SIEVE-AD-r0.1           59.8s
+  SIEVE-AD-r0.25          58.6s
+  SIEVE-AD-r0.5           43.4s
+[Twitter] cluster45
+  SIEVE-AD-r0.05          73.8s
+  SIEVE-AD-r0.1           74.5s
+  SIEVE-AD-r0.25          72.4s
+  SIEVE-AD-r0.5           77.6s
+[MetaCDN] meta_reag
+  SIEVE-AD-r0.05         182.0s
+  SIEVE-AD-r0.1          195.7s
+  SIEVE-AD-r0.25         193.2s
+  SIEVE-AD-r0.5          181.6s
+[MetaCDN] meta_rprn
+  SIEVE-AD-r0.05         467.0s
+  SIEVE-AD-r0.1          484.7s
+  SIEVE-AD-r0.25         569.5s
+  SIEVE-AD-r0.5          672.9s
+[MetaCDN] meta_rnha
+  SIEVE-AD-r0.05         659.7s
+  SIEVE-AD-r0.1          689.7s
+  SIEVE-AD-r0.25         760.5s
+  SIEVE-AD-r0.5          712.1s
+[Wikimedia] wiki_2019t
+  SIEVE-AD-r0.05         933.1s
+  SIEVE-AD-r0.1          925.3s
+  SIEVE-AD-r0.25         995.5s
+  SIEVE-AD-r0.5         1032.7s
+wrote 2300 rows -> /mnt/d/IIT/Sem 1/ACN_COL7254/Project/ACN_Project_Code/versions/v2_sieve_ad/extension/tradeoff/results/tradeoff_miss_ratios.csv

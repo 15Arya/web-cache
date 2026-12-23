@@ -1,0 +1,29 @@
+[MetaCDN] meta_reag
+  SIEVE-eq-r0.05-G16     124.3s
+  SIEVE-eq-r0.1-G16      124.7s
+  SIEVE-eq-r0.25-G16     123.5s
+  SIEVE-eq-r0.5-G16      123.6s
+  SIEVE-eq-r1.0-G16      121.4s
+  SIEVE-eq-r1.0-G32      155.6s
+[MetaCDN] meta_rprn
+  SIEVE-eq-r0.05-G16     322.9s
+  SIEVE-eq-r0.1-G16      314.9s
+  SIEVE-eq-r0.25-G16     352.4s
+  SIEVE-eq-r0.5-G16      349.4s
+  SIEVE-eq-r1.0-G16      365.7s
+  SIEVE-eq-r1.0-G32      359.3s
+[MetaCDN] meta_rnha
+  SIEVE-eq-r0.05-G16     450.5s
+  SIEVE-eq-r0.1-G16      608.5s
+  SIEVE-eq-r0.25-G16     452.9s
+  SIEVE-eq-r0.5-G16      428.2s
+  SIEVE-eq-r1.0-G16      598.0s
+  SIEVE-eq-r1.0-G32      378.2s
+[Wikimedia] wiki_2019t
+  SIEVE-eq-r0.05-G16     705.0s
+  SIEVE-eq-r0.1-G16      716.1s
+  SIEVE-eq-r0.25-G16     709.5s
+  SIEVE-eq-r0.5-G16      704.1s
+  SIEVE-eq-r1.0-G16      681.0s
+  SIEVE-eq-r1.0-G32      579.9s
+wrote 2340 rows -> /mnt/d/IIT/Sem 1/ACN_COL7254/Project/ACN_Project_Code/versions/v2_sieve_ad/extension/tradeoff/results/tradeoff_miss_ratios.csv

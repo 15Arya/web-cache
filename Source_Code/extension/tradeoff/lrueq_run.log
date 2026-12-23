@@ -1,0 +1,37 @@
+[Twitter] cluster26
+  LRU-eq-r0.5-G16         13.1s
+  LRU-eq-r0.5-G32         14.0s
+  LRU-eq-r1.0-G32         15.2s
+[Twitter] cluster10
+  LRU-eq-r0.5-G16         22.6s
+  LRU-eq-r0.5-G32         24.1s
+  LRU-eq-r1.0-G32         25.0s
+[Twitter] cluster50
+  LRU-eq-r0.5-G16         22.4s
+  LRU-eq-r0.5-G32         21.3s
+  LRU-eq-r1.0-G32         23.3s
+[Twitter] cluster53
+  LRU-eq-r0.5-G16         28.9s
+  LRU-eq-r0.5-G32         28.6s
+  LRU-eq-r1.0-G32         30.9s
+[Twitter] cluster45
+  LRU-eq-r0.5-G16         39.9s
+  LRU-eq-r0.5-G32         38.5s
+  LRU-eq-r1.0-G32         37.7s
+[MetaCDN] meta_reag
+  LRU-eq-r0.5-G16        157.4s
+  LRU-eq-r0.5-G32        121.1s
+  LRU-eq-r1.0-G32        112.3s
+[MetaCDN] meta_rprn
+  LRU-eq-r0.5-G16        278.8s
+  LRU-eq-r0.5-G32        271.2s
+  LRU-eq-r1.0-G32        291.5s
+[MetaCDN] meta_rnha
+  LRU-eq-r0.5-G16        325.1s
+  LRU-eq-r0.5-G32        331.2s
+  LRU-eq-r1.0-G32        336.1s
+[Wikimedia] wiki_2019t
+  LRU-eq-r0.5-G16        657.9s
+  LRU-eq-r0.5-G32        654.7s
+  LRU-eq-r1.0-G32        645.5s
+wrote 2880 rows -> /mnt/d/IIT/Sem 1/ACN_COL7254/Project/ACN_Project_Code/versions/v2_sieve_ad/extension/tradeoff/results/tradeoff_miss_ratios.csv

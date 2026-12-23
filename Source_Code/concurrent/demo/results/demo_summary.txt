@@ -1,0 +1,67 @@
+End-to-end demo: loadgen -> caching proxy (16 shards) -> origin (2 ms per fetch)
+Fixed load, open loop; medians over repetitions (3-5 per configuration).
+
+== Twitter c50 cache 5%
+  cache          origin fetch %  origin MB  mean ms  p50 ms  p99 ms p99.9 ms  heap MB
+  LRU                     29.08       6692    1.921   1.113   5.388    7.574    401.5
+  SIEVE                   30.45       8049    1.925   1.094   5.367    7.034    342.2
+  SIEVE-AD g0.5           29.22       7208    1.915   1.077   5.395    7.754    380.2
+  SIEVE-AD g1.0           29.04       7017    1.939   1.085   5.432   10.618    388.0
+  change vs LRU:
+  SIEVE          origin fetches   +4.7%  origin bytes  +20.3%  p50 latency   -1.6%  mean   +0.2%  p99   -0.4%  heap  -14.8%
+  SIEVE-AD g0.5  origin fetches   +0.5%  origin bytes   +7.7%  p50 latency   -3.2%  mean   -0.3%  p99   +0.1%  heap   -5.3%
+  SIEVE-AD g1.0  origin fetches   -0.1%  origin bytes   +4.9%  p50 latency   -2.5%  mean   +0.9%  p99   +0.8%  heap   -3.4%
+  change vs SIEVE:
+  LRU            origin fetches   -4.5%  origin bytes  -16.9%  p50 latency   +1.7%  mean   -0.2%  p99   +0.4%  heap  +17.3%
+  SIEVE-AD g0.5  origin fetches   -4.0%  origin bytes  -10.4%  p50 latency   -1.6%  mean   -0.5%  p99   +0.5%  heap  +11.1%
+  SIEVE-AD g1.0  origin fetches   -4.6%  origin bytes  -12.8%  p50 latency   -0.9%  mean   +0.7%  p99   +1.2%  heap  +13.4%
+  run-to-run spread (max-min)/median: mean latency up to 12%, p99 up to 19%, origin fetches up to 0.0%
+
+== Twitter c53 cache 1%
+  cache          origin fetch %  origin MB  mean ms  p50 ms  p99 ms p99.9 ms  heap MB
+  LRU                     16.78       1126    1.384   0.738   4.905    6.203     67.6
+  SIEVE                   15.98       1047    1.346   0.729   4.851    5.977     70.1
+  SIEVE-AD g0.5           15.73       1037    1.334   0.721   4.832    5.954     70.1
+  SIEVE-AD g1.0           15.70       1038    1.335   0.722   4.851    5.968     70.6
+  change vs LRU:
+  SIEVE          origin fetches   -4.8%  origin bytes   -7.0%  p50 latency   -1.2%  mean   -2.8%  p99   -1.1%  heap   +3.7%
+  SIEVE-AD g0.5  origin fetches   -6.3%  origin bytes   -7.9%  p50 latency   -2.4%  mean   -3.6%  p99   -1.5%  heap   +3.7%
+  SIEVE-AD g1.0  origin fetches   -6.4%  origin bytes   -7.9%  p50 latency   -2.1%  mean   -3.5%  p99   -1.1%  heap   +4.4%
+  change vs SIEVE:
+  LRU            origin fetches   +5.0%  origin bytes   +7.5%  p50 latency   +1.2%  mean   +2.8%  p99   +1.1%  heap   -3.6%
+  SIEVE-AD g0.5  origin fetches   -1.6%  origin bytes   -1.0%  p50 latency   -1.1%  mean   -0.9%  p99   -0.4%  heap   +0.0%
+  SIEVE-AD g1.0  origin fetches   -1.8%  origin bytes   -0.9%  p50 latency   -0.9%  mean   -0.8%  p99   -0.0%  heap   +0.7%
+  run-to-run spread (max-min)/median: mean latency up to 40%, p99 up to 227%, origin fetches up to 0.1%
+
+== Twitter c53 cache 15%
+  cache          origin fetch %  origin MB  mean ms  p50 ms  p99 ms p99.9 ms  heap MB
+  LRU                      5.48        240    0.971   0.655   4.502    5.442    743.2
+  SIEVE                    5.63        236    1.125   0.670   4.911   47.810    688.6
+  SIEVE-AD g0.5            5.59        233    0.978   0.660   4.521    5.474    698.1
+  SIEVE-AD g1.0            5.59        233    0.970   0.656   4.492    5.370    700.9
+  change vs LRU:
+  SIEVE          origin fetches   +2.7%  origin bytes   -1.4%  p50 latency   +2.3%  mean  +15.8%  p99   +9.1%  heap   -7.3%
+  SIEVE-AD g0.5  origin fetches   +2.0%  origin bytes   -2.9%  p50 latency   +0.7%  mean   +0.7%  p99   +0.4%  heap   -6.1%
+  SIEVE-AD g1.0  origin fetches   +2.0%  origin bytes   -2.9%  p50 latency   +0.1%  mean   -0.1%  p99   -0.2%  heap   -5.7%
+  change vs SIEVE:
+  LRU            origin fetches   -2.7%  origin bytes   +1.4%  p50 latency   -2.2%  mean  -13.7%  p99   -8.3%  heap   +7.9%
+  SIEVE-AD g0.5  origin fetches   -0.7%  origin bytes   -1.5%  p50 latency   -1.6%  mean  -13.1%  p99   -7.9%  heap   +1.4%
+  SIEVE-AD g1.0  origin fetches   -0.7%  origin bytes   -1.5%  p50 latency   -2.1%  mean  -13.7%  p99   -8.5%  heap   +1.8%
+  run-to-run spread (max-min)/median: mean latency up to 57%, p99 up to 204%, origin fetches up to 0.2%
+
+== Wikimedia CDN 40K objects
+  cache          origin fetch %  origin MB  mean ms  p50 ms  p99 ms p99.9 ms  heap MB
+  LRU                     78.23      23307    3.744   3.872   8.950   18.432   1488.2
+  SIEVE                   70.87      19935    3.487   3.714   8.721   29.916   1657.7
+  SIEVE-AD g0.5           69.71      19416    3.870   3.723  15.160   84.597   1699.6
+  SIEVE-AD g1.0           69.66      19386    3.402   3.729   8.598   29.308   1688.7
+  change vs LRU:
+  SIEVE          origin fetches   -9.4%  origin bytes  -14.5%  p50 latency   -4.1%  mean   -6.8%  p99   -2.5%  heap  +11.4%
+  SIEVE-AD g0.5  origin fetches  -10.9%  origin bytes  -16.7%  p50 latency   -3.9%  mean   +3.4%  p99  +69.4%  heap  +14.2%
+  SIEVE-AD g1.0  origin fetches  -11.0%  origin bytes  -16.8%  p50 latency   -3.7%  mean   -9.1%  p99   -3.9%  heap  +13.5%
+  change vs SIEVE:
+  LRU            origin fetches  +10.4%  origin bytes  +16.9%  p50 latency   +4.3%  mean   +7.3%  p99   +2.6%  heap  -10.2%
+  SIEVE-AD g0.5  origin fetches   -1.6%  origin bytes   -2.6%  p50 latency   +0.2%  mean  +11.0%  p99  +73.8%  heap   +2.5%
+  SIEVE-AD g1.0  origin fetches   -1.7%  origin bytes   -2.8%  p50 latency   +0.4%  mean   -2.4%  p99   -1.4%  heap   +1.9%
+  run-to-run spread (max-min)/median: mean latency up to 89%, p99 up to 541%, origin fetches up to 0.0%
+

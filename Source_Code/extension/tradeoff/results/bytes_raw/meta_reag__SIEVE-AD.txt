@@ -1,0 +1,10 @@
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst Sieve-AD cache size       84GiB, 45623306 req, miss ratio 0.4494, byte miss ratio 0.2259
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst Sieve-AD cache size      168GiB, 45623306 req, miss ratio 0.4348, byte miss ratio 0.2224
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst Sieve-AD cache size      337GiB, 45623306 req, miss ratio 0.4198, byte miss ratio 0.2187
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst Sieve-AD cache size      843GiB, 45623306 req, miss ratio 0.4006, byte miss ratio 0.2134
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst Sieve-AD cache size     1687GiB, 45623306 req, miss ratio 0.3863, byte miss ratio 0.2090
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst Sieve-AD cache size     3374GiB, 45623306 req, miss ratio 0.3714, byte miss ratio 0.2018
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst Sieve-AD cache size     8436GiB, 45623306 req, miss ratio 0.3493, byte miss ratio 0.1879
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst Sieve-AD cache size    16873GiB, 45623306 req, miss ratio 0.3300, byte miss ratio 0.1753
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst Sieve-AD cache size    33746GiB, 45623306 req, miss ratio 0.3075, byte miss ratio 0.1614
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst Sieve-AD cache size    67493GiB, 45623306 req, miss ratio 0.2866, byte miss ratio 0.1509

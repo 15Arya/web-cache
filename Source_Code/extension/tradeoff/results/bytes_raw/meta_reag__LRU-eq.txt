@@ -1,0 +1,10 @@
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst LRU cache size       84GiB, 45623306 req, miss ratio 0.4485, byte miss ratio 0.2262
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst LRU cache size      168GiB, 45623306 req, miss ratio 0.4342, byte miss ratio 0.2227
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst LRU cache size      337GiB, 45623306 req, miss ratio 0.4190, byte miss ratio 0.2188
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst LRU cache size      843GiB, 45623306 req, miss ratio 0.3984, byte miss ratio 0.2136
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst LRU cache size     1687GiB, 45623306 req, miss ratio 0.3834, byte miss ratio 0.2093
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst LRU cache size     3374GiB, 45623306 req, miss ratio 0.3678, byte miss ratio 0.2019
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst LRU cache size     8436GiB, 45623306 req, miss ratio 0.3453, byte miss ratio 0.1874
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst LRU cache size    16873GiB, 45623306 req, miss ratio 0.3268, byte miss ratio 0.1753
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst LRU cache size    33746GiB, 45623306 req, miss ratio 0.3033, byte miss ratio 0.1617
+/home/soham/sieve/traces/meta_reag.oracleGeneral.zst LRU cache size    67493GiB, 45623306 req, miss ratio 0.2822, byte miss ratio 0.1497

@@ -1,0 +1,300 @@
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      122, 15519097 req, miss ratio 0.5467
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      244, 15519097 req, miss ratio 0.5191
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      611, 15519097 req, miss ratio 0.3266
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     1223, 15519097 req, miss ratio 0.1009
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     2447, 15519097 req, miss ratio 0.0820
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     3671, 15519097 req, miss ratio 0.0810
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     6118, 15519097 req, miss ratio 0.0805
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     9178, 15519097 req, miss ratio 0.0800
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    12237, 15519097 req, miss ratio 0.0798
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    24475, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    36713, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    61189, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    91784, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   122379, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   183568, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   244758, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   367137, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   489516, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   734274, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   979032, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      122, 15519097 req, miss ratio 0.5460
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      244, 15519097 req, miss ratio 0.5188
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      611, 15519097 req, miss ratio 0.3621
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     1223, 15519097 req, miss ratio 0.1009
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     2447, 15519097 req, miss ratio 0.0820
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     3671, 15519097 req, miss ratio 0.0809
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     6118, 15519097 req, miss ratio 0.0804
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     9178, 15519097 req, miss ratio 0.0800
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    12237, 15519097 req, miss ratio 0.0798
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    24475, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    36713, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    61189, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    91784, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   122379, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   183568, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   244758, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   367137, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   489516, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   734274, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   979032, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      122, 15519097 req, miss ratio 0.5453
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      244, 15519097 req, miss ratio 0.5181
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      611, 15519097 req, miss ratio 0.4761
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     1223, 15519097 req, miss ratio 0.1006
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     2447, 15519097 req, miss ratio 0.0819
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     3671, 15519097 req, miss ratio 0.0809
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     6118, 15519097 req, miss ratio 0.0804
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     9178, 15519097 req, miss ratio 0.0800
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    12237, 15519097 req, miss ratio 0.0798
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    24475, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    36713, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    61189, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    91784, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   122379, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   183568, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   244758, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   367137, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   489516, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   734274, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   979032, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      122, 15519097 req, miss ratio 0.5452
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      244, 15519097 req, miss ratio 0.5173
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      611, 15519097 req, miss ratio 0.4844
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     1223, 15519097 req, miss ratio 0.1003
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     2447, 15519097 req, miss ratio 0.0819
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     3671, 15519097 req, miss ratio 0.0809
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     6118, 15519097 req, miss ratio 0.0804
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     9178, 15519097 req, miss ratio 0.0800
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    12237, 15519097 req, miss ratio 0.0798
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    24475, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    36713, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    61189, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    91784, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   122379, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   183568, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   244758, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   367137, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   489516, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   734274, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size   979032, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      122, 15519097 req, miss ratio 0.5506
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      245, 15519097 req, miss ratio 0.5212
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      614, 15519097 req, miss ratio 0.3065
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     1229, 15519097 req, miss ratio 0.1013
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     2459, 15519097 req, miss ratio 0.0820
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     3689, 15519097 req, miss ratio 0.0809
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     6149, 15519097 req, miss ratio 0.0804
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     9224, 15519097 req, miss ratio 0.0801
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    12298, 15519097 req, miss ratio 0.0798
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    24597, 15519097 req, miss ratio 0.0791
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    36896, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    61494, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    92241, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   122988, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   184483, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   245977, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   368966, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   491954, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   737932, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   983909, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      123, 15519097 req, miss ratio 0.5500
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      247, 15519097 req, miss ratio 0.5208
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      617, 15519097 req, miss ratio 0.3035
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     1235, 15519097 req, miss ratio 0.1011
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     2471, 15519097 req, miss ratio 0.0821
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     3707, 15519097 req, miss ratio 0.0809
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     6179, 15519097 req, miss ratio 0.0806
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     9269, 15519097 req, miss ratio 0.0800
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    12359, 15519097 req, miss ratio 0.0798
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    24719, 15519097 req, miss ratio 0.0791
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    37079, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    61799, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    92698, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   123598, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   185397, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   247196, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   370795, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   494393, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   741590, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   988787, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      125, 15519097 req, miss ratio 0.5495
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      250, 15519097 req, miss ratio 0.5201
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      627, 15519097 req, miss ratio 0.2942
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     1254, 15519097 req, miss ratio 0.1007
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     2508, 15519097 req, miss ratio 0.0823
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     3762, 15519097 req, miss ratio 0.0809
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     6271, 15519097 req, miss ratio 0.0804
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     9407, 15519097 req, miss ratio 0.0801
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    12542, 15519097 req, miss ratio 0.0798
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    25085, 15519097 req, miss ratio 0.0791
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    37628, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    62713, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    94070, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   125427, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   188141, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   250855, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   376282, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   501710, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   752565, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size  1003420, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      128, 15519097 req, miss ratio 0.5485
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      256, 15519097 req, miss ratio 0.5189
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      642, 15519097 req, miss ratio 0.2807
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     1284, 15519097 req, miss ratio 0.0999
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     2569, 15519097 req, miss ratio 0.0821
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     3854, 15519097 req, miss ratio 0.0810
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     6423, 15519097 req, miss ratio 0.0804
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     9635, 15519097 req, miss ratio 0.0802
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    12847, 15519097 req, miss ratio 0.0798
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    25695, 15519097 req, miss ratio 0.0791
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    38542, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    64238, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    96357, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   128476, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   192714, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   256952, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   385428, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   513904, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   770857, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size  1027809, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      134, 15519097 req, miss ratio 0.5467
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      269, 15519097 req, miss ratio 0.5165
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      672, 15519097 req, miss ratio 0.2544
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     1345, 15519097 req, miss ratio 0.0988
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     2691, 15519097 req, miss ratio 0.0818
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     4037, 15519097 req, miss ratio 0.0810
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     6728, 15519097 req, miss ratio 0.0803
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    10093, 15519097 req, miss ratio 0.0800
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    13457, 15519097 req, miss ratio 0.0797
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    26914, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    40372, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    67286, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   100930, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   134573, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   201860, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   269146, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   403720, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   538293, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   807440, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size  1076587, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      146, 15519097 req, miss ratio 0.5433
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      293, 15519097 req, miss ratio 0.5124
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      733, 15519097 req, miss ratio 0.2054
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     1467, 15519097 req, miss ratio 0.0957
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     2935, 15519097 req, miss ratio 0.0814
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     4403, 15519097 req, miss ratio 0.0808
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     7338, 15519097 req, miss ratio 0.0804
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    11007, 15519097 req, miss ratio 0.0799
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    14676, 15519097 req, miss ratio 0.0796
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    29353, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    44030, 15519097 req, miss ratio 0.0790
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    73383, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   110075, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   146767, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   220151, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   293535, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   440303, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   587071, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size   880607, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size  1174143, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      128, 15519097 req, miss ratio 0.5249
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      256, 15519097 req, miss ratio 0.5093
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      642, 15519097 req, miss ratio 0.4671
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     1284, 15519097 req, miss ratio 0.0944
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     2569, 15519097 req, miss ratio 0.0802
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     3854, 15519097 req, miss ratio 0.0800
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     6423, 15519097 req, miss ratio 0.0799
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     9635, 15519097 req, miss ratio 0.0798
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    12847, 15519097 req, miss ratio 0.0796
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    25695, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    38542, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    64238, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    96357, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   128476, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   192714, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   256952, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   385428, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   513904, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   770857, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size  1027809, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      134, 15519097 req, miss ratio 0.5239
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      269, 15519097 req, miss ratio 0.5080
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      672, 15519097 req, miss ratio 0.4298
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     1345, 15519097 req, miss ratio 0.0933
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     2691, 15519097 req, miss ratio 0.0802
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     4037, 15519097 req, miss ratio 0.0800
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     6728, 15519097 req, miss ratio 0.0799
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    10093, 15519097 req, miss ratio 0.0798
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    13457, 15519097 req, miss ratio 0.0795
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    26914, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    40372, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    67286, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   100930, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   134573, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   201860, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   269146, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   403720, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   538293, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   807440, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size  1076587, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      146, 15519097 req, miss ratio 0.5219
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      293, 15519097 req, miss ratio 0.5057
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      733, 15519097 req, miss ratio 0.2867
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     1467, 15519097 req, miss ratio 0.0919
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     2935, 15519097 req, miss ratio 0.0801
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     4403, 15519097 req, miss ratio 0.0800
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     7338, 15519097 req, miss ratio 0.0799
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    11007, 15519097 req, miss ratio 0.0797
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    14676, 15519097 req, miss ratio 0.0794
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    29353, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    44030, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    73383, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   110075, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   146767, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   220151, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   293535, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   440303, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   587071, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size   880607, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size  1174143, 15519097 req, miss ratio 0.0789
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size       76KiB, 15519097 req, miss ratio 0.4636, byte miss ratio 0.4973
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      153KiB, 15519097 req, miss ratio 0.1656, byte miss ratio 0.2322
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      307KiB, 15519097 req, miss ratio 0.0871, byte miss ratio 0.0978
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      768KiB, 15519097 req, miss ratio 0.0800, byte miss ratio 0.0663
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     1536KiB, 15519097 req, miss ratio 0.0797, byte miss ratio 0.0660
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     3073KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0657
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     7682KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    15365KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    30730KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    61461KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size       76KiB, 15519097 req, miss ratio 0.3710, byte miss ratio 0.4331
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      153KiB, 15519097 req, miss ratio 0.1511, byte miss ratio 0.2323
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      307KiB, 15519097 req, miss ratio 0.0898, byte miss ratio 0.0950
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size      768KiB, 15519097 req, miss ratio 0.0805, byte miss ratio 0.0669
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     1536KiB, 15519097 req, miss ratio 0.0799, byte miss ratio 0.0662
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     3073KiB, 15519097 req, miss ratio 0.0791, byte miss ratio 0.0658
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size     7682KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0657
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    15365KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0657
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    30730KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve cache size    61461KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size       76KiB, 15519097 req, miss ratio 0.4385, byte miss ratio 0.4842
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      153KiB, 15519097 req, miss ratio 0.1656, byte miss ratio 0.2327
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      307KiB, 15519097 req, miss ratio 0.0894, byte miss ratio 0.0939
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size      768KiB, 15519097 req, miss ratio 0.0805, byte miss ratio 0.0669
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     1536KiB, 15519097 req, miss ratio 0.0798, byte miss ratio 0.0662
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     3073KiB, 15519097 req, miss ratio 0.0791, byte miss ratio 0.0658
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size     7682KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0657
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    15365KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0657
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    30730KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst Sieve-AD cache size    61461KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size       81KiB, 15519097 req, miss ratio 0.4306, byte miss ratio 0.4718
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      163KiB, 15519097 req, miss ratio 0.1508, byte miss ratio 0.2149
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      326KiB, 15519097 req, miss ratio 0.0852, byte miss ratio 0.0882
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size      816KiB, 15519097 req, miss ratio 0.0800, byte miss ratio 0.0663
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     1632KiB, 15519097 req, miss ratio 0.0796, byte miss ratio 0.0660
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     3264KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0657
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size     8160KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    16321KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    32643KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656
+/home/soham/sieve/traces/cluster26.oracleGeneral.sample10.zst LRU cache size    65286KiB, 15519097 req, miss ratio 0.0789, byte miss ratio 0.0656

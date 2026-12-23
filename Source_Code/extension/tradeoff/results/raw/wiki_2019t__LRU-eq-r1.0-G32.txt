@@ -1,0 +1,21 @@
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     1840, 207646002 req, miss ratio 0.9255
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     3680, 207646002 req, miss ratio 0.8995
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     9201, 207646002 req, miss ratio 0.8488
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    18402, 207646002 req, miss ratio 0.7965
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    36804, 207646002 req, miss ratio 0.7310
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    55206, 207646002 req, miss ratio 0.6862
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    92011, 207646002 req, miss ratio 0.6229
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   138016, 207646002 req, miss ratio 0.5686
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   184022, 207646002 req, miss ratio 0.5286
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   368044, 207646002 req, miss ratio 0.4293
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   552067, 207646002 req, miss ratio 0.3726
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   920112, 207646002 req, miss ratio 0.3055
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  1380168, 207646002 req, miss ratio 0.2558
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  1840224, 207646002 req, miss ratio 0.2237
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  2760336, 207646002 req, miss ratio 0.1799
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  3680448, 207646002 req, miss ratio 0.1541
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  5520673, 207646002 req, miss ratio 0.1260
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  7360897, 207646002 req, miss ratio 0.1110
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size 11041346, 207646002 req, miss ratio 0.0958
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size 14721795, 207646002 req, miss ratio 0.0900
+[0m[32m[INFO]  11-20-2026 11:38:06 cli_reader_utils.c:292  (tid=131892639252992): estimated working set size (0.09 sample ratio): 18377117 object 18377117 byte

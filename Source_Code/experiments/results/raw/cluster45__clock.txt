@@ -1,0 +1,26 @@
+
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size      654, 22288116 req, miss ratio 0.5663
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size     1309, 22288116 req, miss ratio 0.5527
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size     3274, 22288116 req, miss ratio 0.5329
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size     6548, 22288116 req, miss ratio 0.5154
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size    13097, 22288116 req, miss ratio 0.4920
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size    19645, 22288116 req, miss ratio 0.4794
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size    32743, 22288116 req, miss ratio 0.4638
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size    49114, 22288116 req, miss ratio 0.4508
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size    65486, 22288116 req, miss ratio 0.4416
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size   130972, 22288116 req, miss ratio 0.4224
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size   196459, 22288116 req, miss ratio 0.4125
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size   327432, 22288116 req, miss ratio 0.4006
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size   491148, 22288116 req, miss ratio 0.3905
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size   654864, 22288116 req, miss ratio 0.3828
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size   982296, 22288116 req, miss ratio 0.3699
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size  1309729, 22288116 req, miss ratio 0.3596
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size  1964593, 22288116 req, miss ratio 0.3424
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size  2619458, 22288116 req, miss ratio 0.3285
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size  3929187, 22288116 req, miss ratio 0.3091
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst Clock cache size  5238916, 22288116 req, miss ratio 0.2977
+[32m[INFO]  10-10-2026 18:50:33 cli_reader_utils.c:268  (tid=8270339712): calculating working set size...
+[0m[32m[INFO]  10-10-2026 18:50:34 cli_reader_utils.c:298  (tid=8270339712): working set size: 6548645 object 6548645 byte
+[0m[32m[INFO]  10-10-2026 18:50:34 cli_parser.c:598  (tid=8270339712): trace path: /Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst, trace_type ORACLE_GENERAL_TRACE, ofilepath /Users/aryanrana/Documents/ACN project/experiments/results/raw/cluster45__clock.cachesim, 10 threads, warmup -1 sec, total 1 algo x 20 size = 20 caches, clock, ignore object size
+[0m[32m[INFO]  10-10-2026 18:50:34 simulator.c:309  (tid=8270339712): simulate_with_multi_caches starts computation, num_warmup_req 0, start cache Clock size 654B, end cache Clock size 5MiB, 20 caches, 10 threads, please wait
+[0m

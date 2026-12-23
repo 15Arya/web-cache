@@ -1,0 +1,10 @@
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst Sieve cache size      341GiB, 88470732 req, miss ratio 0.6095, byte miss ratio 0.2877
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst Sieve cache size      682GiB, 88470732 req, miss ratio 0.5934, byte miss ratio 0.2845
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst Sieve cache size     1364GiB, 88470732 req, miss ratio 0.5749, byte miss ratio 0.2812
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst Sieve cache size     3411GiB, 88470732 req, miss ratio 0.5500, byte miss ratio 0.2763
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst Sieve cache size     6823GiB, 88470732 req, miss ratio 0.5301, byte miss ratio 0.2724
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst Sieve cache size    13646GiB, 88470732 req, miss ratio 0.5079, byte miss ratio 0.2670
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst Sieve cache size    34115GiB, 88470732 req, miss ratio 0.4750, byte miss ratio 0.2553
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst Sieve cache size    68230GiB, 88470732 req, miss ratio 0.4447, byte miss ratio 0.2419
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst Sieve cache size   136460GiB, 88470732 req, miss ratio 0.4037, byte miss ratio 0.2248
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst Sieve cache size   272920GiB, 88470732 req, miss ratio 0.3619, byte miss ratio 0.2095

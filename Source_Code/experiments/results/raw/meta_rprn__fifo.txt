@@ -1,0 +1,26 @@
+
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size     2903, 88470732 req, miss ratio 0.6508
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size     5806, 88470732 req, miss ratio 0.6364
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size    14515, 88470732 req, miss ratio 0.6178
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size    29030, 88470732 req, miss ratio 0.6028
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size    58060, 88470732 req, miss ratio 0.5861
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size    87090, 88470732 req, miss ratio 0.5753
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size   145151, 88470732 req, miss ratio 0.5609
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size   217727, 88470732 req, miss ratio 0.5489
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size   290302, 88470732 req, miss ratio 0.5398
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size   580605, 88470732 req, miss ratio 0.5165
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size   870908, 88470732 req, miss ratio 0.5017
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size  1451514, 88470732 req, miss ratio 0.4819
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size  2177271, 88470732 req, miss ratio 0.4645
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size  2903028, 88470732 req, miss ratio 0.4516
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size  4354542, 88470732 req, miss ratio 0.4307
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size  5806056, 88470732 req, miss ratio 0.4128
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size  8709084, 88470732 req, miss ratio 0.3898
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size 11612112, 88470732 req, miss ratio 0.3735
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size 17418169, 88470732 req, miss ratio 0.3520
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst FIFO cache size 23224225, 88470732 req, miss ratio 0.3373
+[32m[INFO]  10-10-2026 18:57:40 cli_reader_utils.c:268  (tid=8270339712): calculating working set size...
+[0m[32m[INFO]  10-10-2026 18:57:46 cli_reader_utils.c:298  (tid=8270339712): working set size: 29030282 object 29030282 byte
+[0m[32m[INFO]  10-10-2026 18:57:47 cli_parser.c:598  (tid=8270339712): trace path: /Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst, trace_type ORACLE_GENERAL_TRACE, ofilepath /Users/aryanrana/Documents/ACN project/experiments/results/raw/meta_rprn__fifo.cachesim, 10 threads, warmup -1 sec, total 1 algo x 20 size = 20 caches, fifo, ignore object size
+[0m[32m[INFO]  10-10-2026 18:57:47 simulator.c:309  (tid=8270339712): simulate_with_multi_caches starts computation, num_warmup_req 0, start cache FIFO size 3KiB, end cache FIFO size 22MiB, 20 caches, 10 threads, please wait
+[0m

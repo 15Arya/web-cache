@@ -1,0 +1,21 @@
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size       72, 26142189 req, miss ratio 0.5967
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size      145, 26142189 req, miss ratio 0.5303
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size      363, 26142189 req, miss ratio 0.4321
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size      726, 26142189 req, miss ratio 0.3280
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size     1452, 26142189 req, miss ratio 0.2446
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size     2179, 26142189 req, miss ratio 0.2100
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size     3632, 26142189 req, miss ratio 0.1734
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size     5448, 26142189 req, miss ratio 0.1483
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size     7264, 26142189 req, miss ratio 0.1320
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size    14528, 26142189 req, miss ratio 0.0976
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size    21793, 26142189 req, miss ratio 0.0813
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size    36322, 26142189 req, miss ratio 0.0650
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size    54483, 26142189 req, miss ratio 0.0552
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size    72644, 26142189 req, miss ratio 0.0495
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size   108966, 26142189 req, miss ratio 0.0409
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size   145289, 26142189 req, miss ratio 0.0355
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size   217933, 26142189 req, miss ratio 0.0317
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size   290578, 26142189 req, miss ratio 0.0302
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size   435867, 26142189 req, miss ratio 0.0288
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst S3FIFO-0.1000-2 cache size   581156, 26142189 req, miss ratio 0.0280
+[0m[32m[INFO]  11-03-2026 10:04:00 cli_reader_utils.c:297  (tid=132447545938432): working set size: 726445 object 726445 byte

@@ -1,0 +1,10 @@
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size      204MiB, 207646002 req, miss ratio 0.8194, byte miss ratio 0.7675
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size      409MiB, 207646002 req, miss ratio 0.7667, byte miss ratio 0.6967
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size      818MiB, 207646002 req, miss ratio 0.6990, byte miss ratio 0.6111
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     2047MiB, 207646002 req, miss ratio 0.5875, byte miss ratio 0.4821
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     4094MiB, 207646002 req, miss ratio 0.4918, byte miss ratio 0.3819
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     8189MiB, 207646002 req, miss ratio 0.3918, byte miss ratio 0.2888
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    20472MiB, 207646002 req, miss ratio 0.2655, byte miss ratio 0.1865
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    40945MiB, 207646002 req, miss ratio 0.1885, byte miss ratio 0.1304
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    81890MiB, 207646002 req, miss ratio 0.1338, byte miss ratio 0.0928
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   163780MiB, 207646002 req, miss ratio 0.1029, byte miss ratio 0.0717

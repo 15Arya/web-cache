@@ -1,0 +1,34 @@
+Replacing LRU with SIEVE-AD (ghost 0.5x): what a service provider gains and pays.
+Backend numbers are at EQUAL MEMORY: LRU is given the ghost's RAM as extra cache.
+
+Per 1 billion requests:
+  trace       cache cache size     ghost  ghost %  LRU misses  AD misses   saved  backend req saved  backend bytes saved
+  wiki_2019t     1%     4.3 GB    1.5 MB   0.034%     528.7 M    446.8 M +15.49%             81.9 M               2.7 TB
+  wiki_2019t    10%    43.0 GB   14.7 MB   0.034%     223.8 M    183.1 M +18.19%             40.7 M               1.4 TB
+  meta_reag      1%     1.8 TB  981.0 KB   0.000%     383.2 M    377.0 M  +1.62%              6.2 M             171.0 TB
+  meta_reag     10%    18.1 TB    9.8 MB   0.000%     326.1 M    318.5 M  +2.33%              7.6 M             209.6 TB
+  meta_rnha      1%     7.6 TB    2.8 MB   0.000%     600.1 M    586.6 M  +2.25%             13.5 M             627.1 TB
+  meta_rnha     10%    76.5 TB   28.0 MB   0.000%     493.2 M    470.5 M  +4.60%             22.7 M            1054.5 TB
+  meta_rprn      1%     7.3 TB    2.3 MB   0.000%     530.0 M    514.2 M  +2.98%             15.8 M             660.8 TB
+  meta_rprn     10%    73.3 TB   23.2 MB   0.000%     440.0 M    420.5 M  +4.43%             19.5 M             815.6 TB
+  cluster10      1%     3.8 MB  556.5 KB  14.815%     499.9 M    499.9 M  +0.00%              0.0 M                0.0 B
+  cluster10     10%    37.6 MB    5.6 MB  14.815%     499.9 M    499.9 M  +0.00%              0.0 M                0.0 B
+  cluster26      1%     2.0 MB   97.9 KB   4.982%      79.6 M     79.8 M  -0.25%             -0.2 M             -30.9 MB
+  cluster26     10%    19.7 MB  979.0 KB   4.982%      78.9 M     78.9 M  +0.00%              0.0 M                0.0 B
+  cluster45      1%     4.9 MB  523.9 KB  10.604%     437.0 M    433.4 M  +0.82%              3.6 M             184.6 MB
+  cluster45     10%    49.4 MB    5.2 MB  10.604%     379.3 M    375.6 M  +0.98%              3.7 M             189.8 MB
+  cluster50      1%    43.3 MB   21.2 KB   0.049%     568.2 M    537.4 M  +5.42%             30.8 M             576.8 GB
+  cluster50     10%   433.4 MB  212.4 KB   0.049%     182.7 M    183.6 M  -0.49%             -0.9 M             -16.9 GB
+  cluster53      1%    11.0 MB   58.1 KB   0.527%     148.1 M    137.8 M  +6.95%             10.3 M              72.1 GB
+  cluster53     10%   110.2 MB  581.2 KB   0.527%      53.0 M     51.9 M  +2.08%              1.1 M               7.7 GB
+
+  negative 'saved' = SIEVE-AD sends MORE requests to the backend than LRU.
+  cache size: RAM for Twitter (in-memory key-value caches); for the Meta and
+  Wikimedia CDN traces it is mostly flash/disk, where objects average 14-25 MB
+  (Meta) and 23 KB (Wikimedia). The ghost holds only keys, so it stays in RAM.
+
+Cache CPU (measured, Twitter cluster53, cache 10%, 16 threads on 8 cores):
+  LRU (sharded x16)         10.8 M ops/s    1.48 thread-seconds per 1M requests   p99 19.8 us
+  SIEVE-AD (sharded x16)    28.4 M ops/s    0.56 thread-seconds per 1M requests   p99  3.1 us
+  -> SIEVE-AD does the same cache work with 62% less CPU than sharded LRU.
+

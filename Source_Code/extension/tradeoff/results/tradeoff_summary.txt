@@ -1,0 +1,54 @@
+9 traces x 20 sizes = 180 points; 22 points where SIEVE loses to LRU; tie band +-1%
+
+Memory model: cached object = mean object size + 32 B metadata;
+ghost entry = 16 B (8 B key + 8 B hash slot), pessimistic 32 B.
+Ghost memory as % of cache memory, ghost-ratio 1.0:
+  trace       mean obj (B)  16 B/entry  32 B/entry
+  cluster26            129       9.96%      19.93%
+  cluster10             22      29.63%      59.26%
+  cluster50          16293       0.10%       0.20%
+  cluster53           1485       1.05%       2.11%
+  cluster45             43      21.21%      42.42%
+  meta_reag       14774692       0.00%       0.00%
+  meta_rprn       25236226       0.00%       0.00%
+  meta_rnha       21823173       0.00%       0.00%
+  wiki_2019t         23372       0.07%       0.14%
+
+1. Ghost-size sweep (SIEVE-AD, cache size fixed):
+   ghost  mean vs SIEVE  losing pts vs SIEVE  gap to LRU closed   vs LRU W/T/L
+    0.05         +0.33%               +1.48%              34.0%    97/ 65/ 18
+    0.10         +0.39%               +1.94%              44.6%   102/ 60/ 18
+    0.25         +0.40%               +2.50%              57.0%   104/ 60/ 16
+    0.50         +0.57%               +3.02%              69.2%   104/ 63/ 13
+    1.00         +0.60%               +3.09%              71.5%   108/ 59/ 13
+
+2. Equal memory: SIEVE-AD(ghost r) at size C vs plain SIEVE at C*(1+overhead).
+   positive = SIEVE-AD has fewer misses than SIEVE given the same bytes.
+   ghost    G  mean, all pts  mean, losing pts  AD better/tie/worse
+    0.05  G16         +0.30%            +1.44%       17/162/  1
+    0.10  G16         +0.35%            +1.89%       21/158/  1
+    0.25  G16         +0.29%            +2.42%       32/147/  1
+    0.50  G16         +0.35%            +2.84%       45/130/  5
+    1.00  G16         +0.18%            +2.79%       48/116/ 16
+    1.00  G32         -0.29%            +2.48%       45/108/ 27
+
+   For comparison, how much the extra memory alone buys plain SIEVE:
+    0.05  G16         +0.02%            +0.04%
+    0.10  G16         +0.04%            +0.05%
+    0.25  G16         +0.09%            +0.09%
+    0.50  G16         +0.18%            +0.18%
+    1.00  G16         +0.33%            +0.30%
+
+3. Per trace, mean over sizes: SIEVE-AD(r) vs equal-memory SIEVE (G16), %:
+            r=0.1  r=0.25  r=1.0
+trace                           
+cluster10    0.00    0.00  -0.00
+cluster26   -0.88   -2.99  -4.58
+cluster45   -0.08   -0.19  -1.01
+cluster50    2.24    2.80   3.17
+cluster53    0.42    0.69   0.61
+meta_reag    0.24    0.42   0.87
+meta_rnha    0.30    0.54   1.07
+meta_rprn    0.33    0.58   1.15
+wiki_2019t   0.59    0.81   0.35
+

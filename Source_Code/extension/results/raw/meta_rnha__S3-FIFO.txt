@@ -1,0 +1,21 @@
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size     3504, 96680668 req, miss ratio 0.7151
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size     7008, 96680668 req, miss ratio 0.6976
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size    17520, 96680668 req, miss ratio 0.6742
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size    35040, 96680668 req, miss ratio 0.6557
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size    70080, 96680668 req, miss ratio 0.6365
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size   105120, 96680668 req, miss ratio 0.6245
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size   175201, 96680668 req, miss ratio 0.6080
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size   262802, 96680668 req, miss ratio 0.5932
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size   350402, 96680668 req, miss ratio 0.5820
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size   700805, 96680668 req, miss ratio 0.5527
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size  1051208, 96680668 req, miss ratio 0.5320
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size  1752014, 96680668 req, miss ratio 0.5032
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size  2628021, 96680668 req, miss ratio 0.4803
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size  3504028, 96680668 req, miss ratio 0.4635
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size  5256042, 96680668 req, miss ratio 0.4402
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size  7008056, 96680668 req, miss ratio 0.4247
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size 10512084, 96680668 req, miss ratio 0.4045
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size 14016112, 96680668 req, miss ratio 0.3915
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size 21024168, 96680668 req, miss ratio 0.3750
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst S3FIFO-0.1000-2 cache size 28032224, 96680668 req, miss ratio 0.3654
+[0m[32m[INFO]  11-03-2026 10:49:58 cli_reader_utils.c:297  (tid=136249508471296): working set size: 35040280 object 35040280 byte

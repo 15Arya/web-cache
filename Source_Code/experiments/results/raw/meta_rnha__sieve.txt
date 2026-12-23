@@ -1,0 +1,26 @@
+
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size     3504, 96680668 req, miss ratio 0.7128
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size     7008, 96680668 req, miss ratio 0.6983
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size    17520, 96680668 req, miss ratio 0.6776
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size    35040, 96680668 req, miss ratio 0.6606
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size    70080, 96680668 req, miss ratio 0.6423
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size   105120, 96680668 req, miss ratio 0.6309
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size   175201, 96680668 req, miss ratio 0.6153
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size   262802, 96680668 req, miss ratio 0.6016
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size   350402, 96680668 req, miss ratio 0.5908
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size   700805, 96680668 req, miss ratio 0.5615
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1051208, 96680668 req, miss ratio 0.5435
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1752014, 96680668 req, miss ratio 0.5167
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size  2628021, 96680668 req, miss ratio 0.4940
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size  3504028, 96680668 req, miss ratio 0.4772
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size  5256042, 96680668 req, miss ratio 0.4533
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size  7008056, 96680668 req, miss ratio 0.4355
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size 10512084, 96680668 req, miss ratio 0.4140
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size 14016112, 96680668 req, miss ratio 0.3936
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size 21024168, 96680668 req, miss ratio 0.3734
+/Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst Sieve cache size 28032224, 96680668 req, miss ratio 0.3648
+[32m[INFO]  10-10-2026 19:13:37 cli_reader_utils.c:268  (tid=8270339712): calculating working set size...
+[0m[32m[INFO]  10-10-2026 19:13:45 cli_reader_utils.c:298  (tid=8270339712): working set size: 35040280 object 35040280 byte
+[0m[32m[INFO]  10-10-2026 19:13:45 cli_parser.c:598  (tid=8270339712): trace path: /Users/aryanrana/Documents/ACN project/traces/meta_rnha.oracleGeneral.zst, trace_type ORACLE_GENERAL_TRACE, ofilepath /Users/aryanrana/Documents/ACN project/experiments/results/raw/meta_rnha__sieve.cachesim, 10 threads, warmup -1 sec, total 1 algo x 20 size = 20 caches, sieve, ignore object size
+[0m[32m[INFO]  10-10-2026 19:13:45 simulator.c:309  (tid=8270339712): simulate_with_multi_caches starts computation, num_warmup_req 0, start cache Sieve size 3KiB, end cache Sieve size 27MiB, 20 caches, 10 threads, please wait
+[0m

@@ -1,0 +1,26 @@
+
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size     2903, 88470732 req, miss ratio 0.6431
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size     5806, 88470732 req, miss ratio 0.6299
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size    14515, 88470732 req, miss ratio 0.6114
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size    29030, 88470732 req, miss ratio 0.5958
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size    58060, 88470732 req, miss ratio 0.5784
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size    87090, 88470732 req, miss ratio 0.5670
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size   145151, 88470732 req, miss ratio 0.5517
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size   217727, 88470732 req, miss ratio 0.5393
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size   290302, 88470732 req, miss ratio 0.5300
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size   580605, 88470732 req, miss ratio 0.5063
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size   870908, 88470732 req, miss ratio 0.4914
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size  1451514, 88470732 req, miss ratio 0.4711
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size  2177271, 88470732 req, miss ratio 0.4535
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size  2903028, 88470732 req, miss ratio 0.4400
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size  4354542, 88470732 req, miss ratio 0.4177
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size  5806056, 88470732 req, miss ratio 0.3977
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size  8709084, 88470732 req, miss ratio 0.3739
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size 11612112, 88470732 req, miss ratio 0.3563
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size 17418169, 88470732 req, miss ratio 0.3373
+/Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst LRU cache size 23224225, 88470732 req, miss ratio 0.3301
+[32m[INFO]  10-10-2026 18:56:24 cli_reader_utils.c:268  (tid=8270339712): calculating working set size...
+[0m[32m[INFO]  10-10-2026 18:56:30 cli_reader_utils.c:298  (tid=8270339712): working set size: 29030282 object 29030282 byte
+[0m[32m[INFO]  10-10-2026 18:56:31 cli_parser.c:598  (tid=8270339712): trace path: /Users/aryanrana/Documents/ACN project/traces/meta_rprn.oracleGeneral.zst, trace_type ORACLE_GENERAL_TRACE, ofilepath /Users/aryanrana/Documents/ACN project/experiments/results/raw/meta_rprn__lru.cachesim, 10 threads, warmup -1 sec, total 1 algo x 20 size = 20 caches, lru, ignore object size
+[0m[32m[INFO]  10-10-2026 18:56:31 simulator.c:309  (tid=8270339712): simulate_with_multi_caches starts computation, num_warmup_req 0, start cache LRU size 3KiB, end cache LRU size 22MiB, 20 caches, 10 threads, please wait
+[0m

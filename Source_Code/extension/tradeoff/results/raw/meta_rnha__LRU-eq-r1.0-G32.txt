@@ -1,0 +1,21 @@
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     3504, 96680668 req, miss ratio 0.7093
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     7008, 96680668 req, miss ratio 0.6983
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    17520, 96680668 req, miss ratio 0.6829
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    35040, 96680668 req, miss ratio 0.6691
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    70080, 96680668 req, miss ratio 0.6527
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   105120, 96680668 req, miss ratio 0.6414
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   175201, 96680668 req, miss ratio 0.6252
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   262802, 96680668 req, miss ratio 0.6112
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   350403, 96680668 req, miss ratio 0.6001
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   700806, 96680668 req, miss ratio 0.5724
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  1051209, 96680668 req, miss ratio 0.5552
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  1752016, 96680668 req, miss ratio 0.5312
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  2628024, 96680668 req, miss ratio 0.5098
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  3504033, 96680668 req, miss ratio 0.4932
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  5256049, 96680668 req, miss ratio 0.4670
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  7008066, 96680668 req, miss ratio 0.4438
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 10512099, 96680668 req, miss ratio 0.4160
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 14016132, 96680668 req, miss ratio 0.3950
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 21024198, 96680668 req, miss ratio 0.3729
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 28032265, 96680668 req, miss ratio 0.3644
+[0m[32m[INFO]  11-20-2026 11:10:47 cli_reader_utils.c:297  (tid=137829052068352): working set size: 35040280 object 35040280 byte

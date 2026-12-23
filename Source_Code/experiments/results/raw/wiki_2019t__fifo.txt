@@ -1,0 +1,26 @@
+
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size     1837, 207646002 req, miss ratio 0.9318
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size     3675, 207646002 req, miss ratio 0.9078
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size     9188, 207646002 req, miss ratio 0.8620
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size    18377, 207646002 req, miss ratio 0.8152
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size    36754, 207646002 req, miss ratio 0.7568
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size    55131, 207646002 req, miss ratio 0.7169
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size    91885, 207646002 req, miss ratio 0.6600
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size   137828, 207646002 req, miss ratio 0.6106
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size   183771, 207646002 req, miss ratio 0.5734
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size   367542, 207646002 req, miss ratio 0.4787
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size   551313, 207646002 req, miss ratio 0.4226
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size   918855, 207646002 req, miss ratio 0.3535
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size  1378283, 207646002 req, miss ratio 0.3016
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size  1837711, 207646002 req, miss ratio 0.2672
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size  2756567, 207646002 req, miss ratio 0.2194
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size  3675423, 207646002 req, miss ratio 0.1900
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size  5513135, 207646002 req, miss ratio 0.1545
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size  7350846, 207646002 req, miss ratio 0.1342
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size 11026270, 207646002 req, miss ratio 0.1102
+/Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst FIFO cache size 14701693, 207646002 req, miss ratio 0.1000
+[32m[INFO]  10-10-2026 19:30:19 cli_reader_utils.c:268  (tid=8270339712): calculating working set size...
+[0m[32m[INFO]  10-10-2026 19:30:26 cli_reader_utils.c:295  (tid=8270339712): estimated working set size (0.09 sample ratio): 18377117 object 18377117 byte
+[0m[32m[INFO]  10-10-2026 19:30:26 cli_parser.c:598  (tid=8270339712): trace path: /Users/aryanrana/Documents/ACN project/traces/wiki_2019t.oracleGeneral.zst, trace_type ORACLE_GENERAL_TRACE, ofilepath /Users/aryanrana/Documents/ACN project/experiments/results/raw/wiki_2019t__fifo.cachesim, 10 threads, warmup -1 sec, total 1 algo x 20 size = 20 caches, fifo, ignore object size
+[0m[32m[INFO]  10-10-2026 19:30:26 simulator.c:309  (tid=8270339712): simulate_with_multi_caches starts computation, num_warmup_req 0, start cache FIFO size 2KiB, end cache FIFO size 14MiB, 20 caches, 10 threads, please wait
+[0m

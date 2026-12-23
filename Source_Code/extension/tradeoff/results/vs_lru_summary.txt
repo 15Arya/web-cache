@@ -1,0 +1,40 @@
+SIEVE-AD vs LRU: 9 traces x 20 sizes = 180 points; tie band +-1%.
+Relative miss reduction = (LRU misses - SIEVE-AD misses) / LRU misses;
+positive means SIEVE-AD sends fewer requests to the backend.
+
+  case                                                 W/T/L    mean  median   worst    best
+  ghost 0.5x, same object count                  104/ 63/ 13  +2.74%  +1.61%  -9.41% +20.87%
+  ghost 0.5x, equal memory (16 B ghost entry)     94/ 70/ 16  +2.61%  +1.39%  -9.41% +20.76%
+  ghost 0.5x, equal memory (32 B ghost entry)     92/ 70/ 18  +2.45%  +1.24% -12.70% +20.65%
+  ghost 1.0x, same object count                  108/ 59/ 13  +2.79%  +1.72%  -8.14% +20.19%
+  ghost 1.0x, equal memory (32 B ghost entry)     89/ 69/ 22  +1.99%  +0.81% -68.99% +19.78%
+
+Per trace, ghost 0.5x at equal memory (16 B entries):
+  trace       dataset           mean   worst    best  backend req saved / 1M req (mean)
+  cluster10   Twitter         -0.00%  -0.04%  +0.00%                                -15
+  cluster26   Twitter         -1.00%  -6.25%  +0.00%                              -2760
+  cluster45   Twitter         +0.66%  -1.09%  +1.97%                               3280
+  cluster50   Twitter         +0.34%  -9.41%  +6.01%                               -995
+  cluster53   Twitter         +5.52%  -2.12% +20.76%                              19100
+  meta_reag   Meta CDN        +1.51%  -0.22%  +2.43%                               5880
+  meta_rnha   Meta CDN        +2.18%  -0.11%  +4.60%                              11855
+  meta_rprn   Meta CDN        +2.56%  -0.06%  +4.43%                              12815
+  wiki_2019t  Wikimedia CDN  +11.69%  +0.22% +18.48%                              51490
+
+Points where SIEVE-AD loses by more than 1% (ghost 0.5x, equal memory):
+  cluster50   cache 0.0001  LRU 0.7417  SIEVE-AD 0.8115  (-9.41%)
+  cluster50   cache 0.0002  LRU 0.7224  SIEVE-AD 0.7815  (-8.18%)
+  cluster26   cache 0.001   LRU 0.0944  SIEVE-AD 0.1003  (-6.25%)
+  cluster26   cache 0.0001  LRU 0.5249  SIEVE-AD 0.5452  (-3.87%)
+  cluster26   cache 0.0005  LRU 0.4671  SIEVE-AD 0.4844  (-3.70%)
+  cluster50   cache 0.0005  LRU 0.7208  SIEVE-AD 0.7462  (-3.52%)
+  cluster53   cache 0.6     LRU 0.0283  SIEVE-AD 0.0289  (-2.12%)
+  cluster26   cache 0.002   LRU 0.0802  SIEVE-AD 0.0819  (-2.12%)
+  cluster53   cache 0.4     LRU 0.0302  SIEVE-AD 0.0308  (-1.99%)
+  cluster50   cache 0.001   LRU 0.7191  SIEVE-AD 0.7308  (-1.63%)
+  cluster26   cache 0.0002  LRU 0.5093  SIEVE-AD 0.5173  (-1.57%)
+  cluster53   cache 0.3     LRU 0.0327  SIEVE-AD 0.0331  (-1.22%)
+  cluster26   cache 0.003   LRU 0.0800  SIEVE-AD 0.0809  (-1.12%)
+  cluster45   cache 0.6     LRU 0.3041  SIEVE-AD 0.3074  (-1.09%)
+  cluster53   cache 0.8     LRU 0.0279  SIEVE-AD 0.0282  (-1.08%)
+  cluster45   cache 0.4     LRU 0.3229  SIEVE-AD 0.3263  (-1.05%)

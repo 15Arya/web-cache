@@ -1,0 +1,21 @@
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size     2903, 88470732 req, miss ratio 0.6431
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size     5806, 88470732 req, miss ratio 0.6299
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size    14515, 88470732 req, miss ratio 0.6114
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size    29030, 88470732 req, miss ratio 0.5958
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size    58060, 88470732 req, miss ratio 0.5784
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size    87090, 88470732 req, miss ratio 0.5670
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size   145151, 88470732 req, miss ratio 0.5517
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size   217727, 88470732 req, miss ratio 0.5393
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size   290303, 88470732 req, miss ratio 0.5300
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size   580606, 88470732 req, miss ratio 0.5063
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size   870909, 88470732 req, miss ratio 0.4914
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size  1451515, 88470732 req, miss ratio 0.4711
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size  2177273, 88470732 req, miss ratio 0.4535
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size  2903031, 88470732 req, miss ratio 0.4400
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size  4354547, 88470732 req, miss ratio 0.4177
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size  5806063, 88470732 req, miss ratio 0.3977
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size  8709095, 88470732 req, miss ratio 0.3739
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size 11612127, 88470732 req, miss ratio 0.3563
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size 17418191, 88470732 req, miss ratio 0.3373
+/home/soham/sieve/traces/meta_rprn.oracleGeneral.zst LRU cache size 23224255, 88470732 req, miss ratio 0.3301
+[0m[32m[INFO]  11-20-2026 10:54:54 cli_reader_utils.c:297  (tid=131210884522496): working set size: 29030282 object 29030282 byte

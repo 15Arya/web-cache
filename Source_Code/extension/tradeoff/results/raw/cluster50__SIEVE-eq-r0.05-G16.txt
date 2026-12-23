@@ -1,0 +1,21 @@
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size       26, 13983364 req, miss ratio 0.9230
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size       53, 13983364 req, miss ratio 0.8805
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size      132, 13983364 req, miss ratio 0.8215
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size      265, 13983364 req, miss ratio 0.7816
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size      531, 13983364 req, miss ratio 0.7390
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size      796, 13983364 req, miss ratio 0.7025
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size     1327, 13983364 req, miss ratio 0.6421
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size     1991, 13983364 req, miss ratio 0.5870
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size     2655, 13983364 req, miss ratio 0.5471
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size     5310, 13983364 req, miss ratio 0.4542
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size     7965, 13983364 req, miss ratio 0.3818
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size    13275, 13983364 req, miss ratio 0.2885
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size    19912, 13983364 req, miss ratio 0.2249
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size    26550, 13983364 req, miss ratio 0.1875
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size    39825, 13983364 req, miss ratio 0.1453
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size    53100, 13983364 req, miss ratio 0.1203
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size    79650, 13983364 req, miss ratio 0.0792
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size   106201, 13983364 req, miss ratio 0.0533
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size   159301, 13983364 req, miss ratio 0.0285
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve cache size   212402, 13983364 req, miss ratio 0.0207
+[0m[32m[INFO]  11-19-2026 16:16:45 cli_reader_utils.c:297  (tid=126572655665664): working set size: 265490 object 265490 byte

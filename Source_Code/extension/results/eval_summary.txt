@@ -1,0 +1,41 @@
+9 traces x 20 sizes = 180 points; tie band +-1%
+
+Against LRU (win / tie / lose):
+  ARC        94 /  73 /  13
+  S3-FIFO   111 /  58 /  11
+  SIEVE      91 /  67 /  22
+  SIEVE-G   108 /  59 /  13
+  SIEVE-AD  108 /  59 /  13
+
+The 22 points where SIEVE loses to LRU:
+  SIEVE-G   closes  62.6% of the miss-ratio gap to LRU,  2.83% fewer misses than SIEVE on average, still loses at 13
+  SIEVE-AD  closes  71.5% of the miss-ratio gap to LRU,  3.09% fewer misses than SIEVE on average, still loses at 13
+  ARC       closes  95.8% of the miss-ratio gap to LRU,  2.63% fewer misses than SIEVE on average, still loses at 8
+  S3-FIFO   closes  14.8% of the miss-ratio gap to LRU, -0.27% fewer misses than SIEVE on average, still loses at 11
+
+Relative miss reduction vs SIEVE over all points (mean / best / worst):
+  SIEVE-G    +0.58% / +10.71% / -55.97%
+  SIEVE-AD   +0.60% / +13.50% / -56.64%
+  ARC        -0.26% / +21.04% / -61.56%
+  S3-FIFO    +1.62% / +13.21% / -47.63%
+  LRU        -2.50% / +19.64% / -55.61%
+
+Mean relative miss reduction vs SIEVE, per trace:
+              LRU   ARC  S3-FIFO  SIEVE-G  SIEVE-AD
+trace                                              
+cluster10    0.00  0.00     0.00     0.00      0.00
+cluster26   -1.92 -2.14    -2.19    -2.58     -2.61
+cluster45   -1.18 -0.36     2.83     0.41      0.41
+cluster50    2.64  1.38     3.17     2.94      3.22
+cluster53   -5.22 -1.85     5.82     0.98      0.98
+meta_reag   -0.91  0.41     0.95     0.87      0.87
+meta_rnha   -1.43  0.52     1.33     1.07      1.07
+meta_rprn   -1.75  0.62     1.05     1.15      1.15
+wiki_2019t -12.71 -0.94     1.66     0.36      0.36
+
+Lowest miss ratio at a point (ties go to the first in column order):
+S3-FIFO    104
+LRU         53
+ARC         14
+SIEVE-G      8
+SIEVE        1

@@ -1,0 +1,10 @@
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve-AD cache size        2MiB, 13983364 req, miss ratio 0.7413, byte miss ratio 0.8634
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve-AD cache size        4MiB, 13983364 req, miss ratio 0.7238, byte miss ratio 0.8479
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve-AD cache size        8MiB, 13983364 req, miss ratio 0.6896, byte miss ratio 0.8180
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve-AD cache size       20MiB, 13983364 req, miss ratio 0.5990, byte miss ratio 0.7408
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve-AD cache size       41MiB, 13983364 req, miss ratio 0.5045, byte miss ratio 0.6645
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve-AD cache size       82MiB, 13983364 req, miss ratio 0.4190, byte miss ratio 0.5834
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve-AD cache size      206MiB, 13983364 req, miss ratio 0.3105, byte miss ratio 0.3821
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve-AD cache size      412MiB, 13983364 req, miss ratio 0.2036, byte miss ratio 0.2310
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve-AD cache size      825MiB, 13983364 req, miss ratio 0.1284, byte miss ratio 0.1370
+/home/soham/sieve/traces/cluster50.oracleGeneral.sample10.zst Sieve-AD cache size     1650MiB, 13983364 req, miss ratio 0.0644, byte miss ratio 0.0640

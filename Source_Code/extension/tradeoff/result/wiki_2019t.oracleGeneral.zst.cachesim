@@ -1,0 +1,300 @@
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     1837, 207646002 req, miss ratio 0.8768
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     3675, 207646002 req, miss ratio 0.8408
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     9188, 207646002 req, miss ratio 0.7780
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    18377, 207646002 req, miss ratio 0.7178
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    36754, 207646002 req, miss ratio 0.6463
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    55131, 207646002 req, miss ratio 0.5997
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    91885, 207646002 req, miss ratio 0.5358
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   137828, 207646002 req, miss ratio 0.4840
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   183771, 207646002 req, miss ratio 0.4467
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   367542, 207646002 req, miss ratio 0.3570
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   551313, 207646002 req, miss ratio 0.3067
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   918855, 207646002 req, miss ratio 0.2493
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  1378283, 207646002 req, miss ratio 0.2093
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  1837711, 207646002 req, miss ratio 0.1844
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  2756567, 207646002 req, miss ratio 0.1551
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  3675423, 207646002 req, miss ratio 0.1375
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  5513135, 207646002 req, miss ratio 0.1165
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  7350846, 207646002 req, miss ratio 0.1050
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size 11026270, 207646002 req, miss ratio 0.0943
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size 14701693, 207646002 req, miss ratio 0.0899
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     1837, 207646002 req, miss ratio 0.8786
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     3675, 207646002 req, miss ratio 0.8425
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     9188, 207646002 req, miss ratio 0.7797
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    18377, 207646002 req, miss ratio 0.7196
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    36755, 207646002 req, miss ratio 0.6484
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    55133, 207646002 req, miss ratio 0.6019
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    91888, 207646002 req, miss ratio 0.5385
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   137833, 207646002 req, miss ratio 0.4859
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   183777, 207646002 req, miss ratio 0.4482
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   367554, 207646002 req, miss ratio 0.3578
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   551332, 207646002 req, miss ratio 0.3074
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   918887, 207646002 req, miss ratio 0.2501
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1378330, 207646002 req, miss ratio 0.2109
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1837774, 207646002 req, miss ratio 0.1866
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  2756661, 207646002 req, miss ratio 0.1575
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  3675549, 207646002 req, miss ratio 0.1391
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  5513323, 207646002 req, miss ratio 0.1171
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  7351098, 207646002 req, miss ratio 0.1052
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 11026647, 207646002 req, miss ratio 0.0943
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 14702196, 207646002 req, miss ratio 0.0899
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     1837, 207646002 req, miss ratio 0.8766
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     3675, 207646002 req, miss ratio 0.8406
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     9188, 207646002 req, miss ratio 0.7781
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    18377, 207646002 req, miss ratio 0.7177
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    36754, 207646002 req, miss ratio 0.6461
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    55131, 207646002 req, miss ratio 0.5989
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    91885, 207646002 req, miss ratio 0.5353
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   137828, 207646002 req, miss ratio 0.4836
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   183771, 207646002 req, miss ratio 0.4464
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   367542, 207646002 req, miss ratio 0.3570
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   551313, 207646002 req, miss ratio 0.3066
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   918855, 207646002 req, miss ratio 0.2488
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  1378283, 207646002 req, miss ratio 0.2087
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  1837711, 207646002 req, miss ratio 0.1842
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  2756567, 207646002 req, miss ratio 0.1542
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  3675423, 207646002 req, miss ratio 0.1366
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  5513135, 207646002 req, miss ratio 0.1159
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  7350846, 207646002 req, miss ratio 0.1048
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size 11026270, 207646002 req, miss ratio 0.0943
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size 14701693, 207646002 req, miss ratio 0.0899
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     1837, 207646002 req, miss ratio 0.8786
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     3675, 207646002 req, miss ratio 0.8425
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     9189, 207646002 req, miss ratio 0.7797
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    18378, 207646002 req, miss ratio 0.7196
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    36756, 207646002 req, miss ratio 0.6484
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    55135, 207646002 req, miss ratio 0.6019
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    91891, 207646002 req, miss ratio 0.5385
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   137837, 207646002 req, miss ratio 0.4859
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   183783, 207646002 req, miss ratio 0.4482
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   367567, 207646002 req, miss ratio 0.3578
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   551351, 207646002 req, miss ratio 0.3074
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   918918, 207646002 req, miss ratio 0.2501
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1378378, 207646002 req, miss ratio 0.2109
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1837837, 207646002 req, miss ratio 0.1866
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  2756756, 207646002 req, miss ratio 0.1575
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  3675674, 207646002 req, miss ratio 0.1391
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  5513512, 207646002 req, miss ratio 0.1171
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  7351349, 207646002 req, miss ratio 0.1052
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 11027024, 207646002 req, miss ratio 0.0943
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 14702698, 207646002 req, miss ratio 0.0899
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     1838, 207646002 req, miss ratio 0.8786
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     3676, 207646002 req, miss ratio 0.8425
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     9190, 207646002 req, miss ratio 0.7797
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    18380, 207646002 req, miss ratio 0.7195
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    36760, 207646002 req, miss ratio 0.6483
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    55140, 207646002 req, miss ratio 0.6019
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    91901, 207646002 req, miss ratio 0.5385
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   137851, 207646002 req, miss ratio 0.4859
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   183802, 207646002 req, miss ratio 0.4482
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   367605, 207646002 req, miss ratio 0.3577
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   551407, 207646002 req, miss ratio 0.3074
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   919012, 207646002 req, miss ratio 0.2501
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1378519, 207646002 req, miss ratio 0.2109
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1838025, 207646002 req, miss ratio 0.1866
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  2757038, 207646002 req, miss ratio 0.1575
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  3676051, 207646002 req, miss ratio 0.1391
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  5514077, 207646002 req, miss ratio 0.1171
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  7352103, 207646002 req, miss ratio 0.1052
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 11028154, 207646002 req, miss ratio 0.0943
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 14704206, 207646002 req, miss ratio 0.0899
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     1837, 207646002 req, miss ratio 0.8764
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     3675, 207646002 req, miss ratio 0.8407
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     9188, 207646002 req, miss ratio 0.7786
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    18377, 207646002 req, miss ratio 0.7182
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    36754, 207646002 req, miss ratio 0.6458
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    55131, 207646002 req, miss ratio 0.5980
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    91885, 207646002 req, miss ratio 0.5349
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   137828, 207646002 req, miss ratio 0.4833
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   183771, 207646002 req, miss ratio 0.4463
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   367542, 207646002 req, miss ratio 0.3572
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   551313, 207646002 req, miss ratio 0.3070
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   918855, 207646002 req, miss ratio 0.2488
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  1378283, 207646002 req, miss ratio 0.2083
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  1837711, 207646002 req, miss ratio 0.1833
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  2756567, 207646002 req, miss ratio 0.1526
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  3675423, 207646002 req, miss ratio 0.1350
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  5513135, 207646002 req, miss ratio 0.1148
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  7350846, 207646002 req, miss ratio 0.1043
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size 11026270, 207646002 req, miss ratio 0.0943
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size 14701693, 207646002 req, miss ratio 0.0899
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     1838, 207646002 req, miss ratio 0.8786
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     3676, 207646002 req, miss ratio 0.8425
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     9191, 207646002 req, miss ratio 0.7797
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    18383, 207646002 req, miss ratio 0.7195
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    36766, 207646002 req, miss ratio 0.6483
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    55150, 207646002 req, miss ratio 0.6019
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    91916, 207646002 req, miss ratio 0.5385
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   137875, 207646002 req, miss ratio 0.4859
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   183833, 207646002 req, miss ratio 0.4482
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   367667, 207646002 req, miss ratio 0.3577
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   551501, 207646002 req, miss ratio 0.3074
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   919169, 207646002 req, miss ratio 0.2500
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1378754, 207646002 req, miss ratio 0.2109
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1838339, 207646002 req, miss ratio 0.1866
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  2757509, 207646002 req, miss ratio 0.1575
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  3676679, 207646002 req, miss ratio 0.1391
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  5515019, 207646002 req, miss ratio 0.1171
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  7353359, 207646002 req, miss ratio 0.1052
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 11030039, 207646002 req, miss ratio 0.0943
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 14706719, 207646002 req, miss ratio 0.0899
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     1837, 207646002 req, miss ratio 0.8766
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     3675, 207646002 req, miss ratio 0.8415
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     9188, 207646002 req, miss ratio 0.7797
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    18377, 207646002 req, miss ratio 0.7190
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    36754, 207646002 req, miss ratio 0.6460
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    55131, 207646002 req, miss ratio 0.5981
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    91885, 207646002 req, miss ratio 0.5351
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   137828, 207646002 req, miss ratio 0.4837
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   183771, 207646002 req, miss ratio 0.4468
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   367542, 207646002 req, miss ratio 0.3586
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   551313, 207646002 req, miss ratio 0.3084
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   918855, 207646002 req, miss ratio 0.2501
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  1378283, 207646002 req, miss ratio 0.2086
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  1837711, 207646002 req, miss ratio 0.1831
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  2756567, 207646002 req, miss ratio 0.1521
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  3675423, 207646002 req, miss ratio 0.1339
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  5513135, 207646002 req, miss ratio 0.1139
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size  7350846, 207646002 req, miss ratio 0.1038
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size 11026270, 207646002 req, miss ratio 0.0943
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size 14701693, 207646002 req, miss ratio 0.0899
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     1838, 207646002 req, miss ratio 0.8786
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     3677, 207646002 req, miss ratio 0.8425
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     9194, 207646002 req, miss ratio 0.7797
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    18389, 207646002 req, miss ratio 0.7195
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    36779, 207646002 req, miss ratio 0.6483
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    55169, 207646002 req, miss ratio 0.6018
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    91948, 207646002 req, miss ratio 0.5384
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   137922, 207646002 req, miss ratio 0.4858
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   183896, 207646002 req, miss ratio 0.4481
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   367793, 207646002 req, miss ratio 0.3577
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   551690, 207646002 req, miss ratio 0.3074
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   919484, 207646002 req, miss ratio 0.2500
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1379226, 207646002 req, miss ratio 0.2109
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1838968, 207646002 req, miss ratio 0.1866
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  2758452, 207646002 req, miss ratio 0.1575
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  3677936, 207646002 req, miss ratio 0.1391
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  5516904, 207646002 req, miss ratio 0.1170
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  7355872, 207646002 req, miss ratio 0.1052
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 11033808, 207646002 req, miss ratio 0.0943
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 14711744, 207646002 req, miss ratio 0.0899
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     1840, 207646002 req, miss ratio 0.8785
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     3680, 207646002 req, miss ratio 0.8424
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     9201, 207646002 req, miss ratio 0.7796
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    18402, 207646002 req, miss ratio 0.7195
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    36804, 207646002 req, miss ratio 0.6482
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    55206, 207646002 req, miss ratio 0.6018
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    92011, 207646002 req, miss ratio 0.5383
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   138016, 207646002 req, miss ratio 0.4858
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   184022, 207646002 req, miss ratio 0.4480
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   368044, 207646002 req, miss ratio 0.3576
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   552067, 207646002 req, miss ratio 0.3073
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   920112, 207646002 req, miss ratio 0.2499
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1380168, 207646002 req, miss ratio 0.2108
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  1840224, 207646002 req, miss ratio 0.1865
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  2760336, 207646002 req, miss ratio 0.1575
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  3680448, 207646002 req, miss ratio 0.1390
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  5520673, 207646002 req, miss ratio 0.1170
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size  7360897, 207646002 req, miss ratio 0.1052
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 11041346, 207646002 req, miss ratio 0.0943
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size 14721795, 207646002 req, miss ratio 0.0899
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     1838, 207646002 req, miss ratio 0.9255
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     3676, 207646002 req, miss ratio 0.8995
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     9191, 207646002 req, miss ratio 0.8488
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    18383, 207646002 req, miss ratio 0.7966
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    36766, 207646002 req, miss ratio 0.7311
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    55150, 207646002 req, miss ratio 0.6864
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    91916, 207646002 req, miss ratio 0.6231
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   137875, 207646002 req, miss ratio 0.5687
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   183833, 207646002 req, miss ratio 0.5287
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   367667, 207646002 req, miss ratio 0.4294
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   551501, 207646002 req, miss ratio 0.3728
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   919169, 207646002 req, miss ratio 0.3056
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  1378754, 207646002 req, miss ratio 0.2559
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  1838339, 207646002 req, miss ratio 0.2238
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  2757509, 207646002 req, miss ratio 0.1800
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  3676679, 207646002 req, miss ratio 0.1541
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  5515019, 207646002 req, miss ratio 0.1261
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  7353359, 207646002 req, miss ratio 0.1110
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size 11030039, 207646002 req, miss ratio 0.0958
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size 14706719, 207646002 req, miss ratio 0.0901
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     1838, 207646002 req, miss ratio 0.9255
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     3677, 207646002 req, miss ratio 0.8995
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     9194, 207646002 req, miss ratio 0.8488
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    18389, 207646002 req, miss ratio 0.7965
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    36779, 207646002 req, miss ratio 0.7311
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    55169, 207646002 req, miss ratio 0.6863
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    91948, 207646002 req, miss ratio 0.6230
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   137922, 207646002 req, miss ratio 0.5687
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   183896, 207646002 req, miss ratio 0.5287
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   367793, 207646002 req, miss ratio 0.4293
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   551690, 207646002 req, miss ratio 0.3727
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   919484, 207646002 req, miss ratio 0.3056
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  1379226, 207646002 req, miss ratio 0.2559
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  1838968, 207646002 req, miss ratio 0.2238
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  2758452, 207646002 req, miss ratio 0.1800
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  3677936, 207646002 req, miss ratio 0.1541
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  5516904, 207646002 req, miss ratio 0.1261
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  7355872, 207646002 req, miss ratio 0.1110
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size 11033808, 207646002 req, miss ratio 0.0958
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size 14711744, 207646002 req, miss ratio 0.0901
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     1840, 207646002 req, miss ratio 0.9255
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     3680, 207646002 req, miss ratio 0.8995
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     9201, 207646002 req, miss ratio 0.8488
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    18402, 207646002 req, miss ratio 0.7965
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    36804, 207646002 req, miss ratio 0.7310
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    55206, 207646002 req, miss ratio 0.6862
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    92011, 207646002 req, miss ratio 0.6229
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   138016, 207646002 req, miss ratio 0.5686
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   184022, 207646002 req, miss ratio 0.5286
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   368044, 207646002 req, miss ratio 0.4293
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   552067, 207646002 req, miss ratio 0.3726
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   920112, 207646002 req, miss ratio 0.3055
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  1380168, 207646002 req, miss ratio 0.2558
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  1840224, 207646002 req, miss ratio 0.2237
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  2760336, 207646002 req, miss ratio 0.1799
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  3680448, 207646002 req, miss ratio 0.1541
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  5520673, 207646002 req, miss ratio 0.1260
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size  7360897, 207646002 req, miss ratio 0.1110
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size 11041346, 207646002 req, miss ratio 0.0958
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size 14721795, 207646002 req, miss ratio 0.0900
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size      204MiB, 207646002 req, miss ratio 0.8702, byte miss ratio 0.8473
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size      409MiB, 207646002 req, miss ratio 0.8232, byte miss ratio 0.7859
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size      818MiB, 207646002 req, miss ratio 0.7625, byte miss ratio 0.7068
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     2047MiB, 207646002 req, miss ratio 0.6582, byte miss ratio 0.5769
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     4094MiB, 207646002 req, miss ratio 0.5614, byte miss ratio 0.4661
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     8189MiB, 207646002 req, miss ratio 0.4558, byte miss ratio 0.3564
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    20472MiB, 207646002 req, miss ratio 0.3199, byte miss ratio 0.2333
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    40945MiB, 207646002 req, miss ratio 0.2306, byte miss ratio 0.1619
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    81890MiB, 207646002 req, miss ratio 0.1563, byte miss ratio 0.1085
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   163780MiB, 207646002 req, miss ratio 0.1116, byte miss ratio 0.0774
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size      204MiB, 207646002 req, miss ratio 0.8202, byte miss ratio 0.7641
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size      409MiB, 207646002 req, miss ratio 0.7680, byte miss ratio 0.6930
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size      818MiB, 207646002 req, miss ratio 0.7016, byte miss ratio 0.6085
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     2047MiB, 207646002 req, miss ratio 0.5919, byte miss ratio 0.4820
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     4094MiB, 207646002 req, miss ratio 0.4935, byte miss ratio 0.3811
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size     8189MiB, 207646002 req, miss ratio 0.3904, byte miss ratio 0.2868
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    20472MiB, 207646002 req, miss ratio 0.2633, byte miss ratio 0.1853
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    40945MiB, 207646002 req, miss ratio 0.1897, byte miss ratio 0.1322
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size    81890MiB, 207646002 req, miss ratio 0.1373, byte miss ratio 0.0958
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve cache size   163780MiB, 207646002 req, miss ratio 0.1043, byte miss ratio 0.0727
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size      204MiB, 207646002 req, miss ratio 0.8194, byte miss ratio 0.7675
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size      409MiB, 207646002 req, miss ratio 0.7667, byte miss ratio 0.6967
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size      818MiB, 207646002 req, miss ratio 0.6990, byte miss ratio 0.6111
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     2047MiB, 207646002 req, miss ratio 0.5875, byte miss ratio 0.4821
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     4094MiB, 207646002 req, miss ratio 0.4918, byte miss ratio 0.3819
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size     8189MiB, 207646002 req, miss ratio 0.3918, byte miss ratio 0.2888
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    20472MiB, 207646002 req, miss ratio 0.2655, byte miss ratio 0.1865
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    40945MiB, 207646002 req, miss ratio 0.1885, byte miss ratio 0.1304
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size    81890MiB, 207646002 req, miss ratio 0.1338, byte miss ratio 0.0928
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst Sieve-AD cache size   163780MiB, 207646002 req, miss ratio 0.1029, byte miss ratio 0.0717
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size      204MiB, 207646002 req, miss ratio 0.8702, byte miss ratio 0.8472
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size      409MiB, 207646002 req, miss ratio 0.8231, byte miss ratio 0.7858
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size      819MiB, 207646002 req, miss ratio 0.7624, byte miss ratio 0.7068
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     2047MiB, 207646002 req, miss ratio 0.6582, byte miss ratio 0.5768
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     4095MiB, 207646002 req, miss ratio 0.5613, byte miss ratio 0.4661
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size     8191MiB, 207646002 req, miss ratio 0.4558, byte miss ratio 0.3563
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    20479MiB, 207646002 req, miss ratio 0.3199, byte miss ratio 0.2332
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    40959MiB, 207646002 req, miss ratio 0.2306, byte miss ratio 0.1619
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size    81918MiB, 207646002 req, miss ratio 0.1563, byte miss ratio 0.1084
+/home/soham/sieve/traces/wiki_2019t.oracleGeneral.zst LRU cache size   163836MiB, 207646002 req, miss ratio 0.1116, byte miss ratio 0.0774

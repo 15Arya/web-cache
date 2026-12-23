@@ -1,0 +1,26 @@
+
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size     1226, 45623306 req, miss ratio 0.4742
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size     2452, 45623306 req, miss ratio 0.4603
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size     6131, 45623306 req, miss ratio 0.4411
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size    12262, 45623306 req, miss ratio 0.4269
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size    24525, 45623306 req, miss ratio 0.4128
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size    36787, 45623306 req, miss ratio 0.4047
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size    61312, 45623306 req, miss ratio 0.3942
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size    91969, 45623306 req, miss ratio 0.3858
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size   122625, 45623306 req, miss ratio 0.3794
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size   245250, 45623306 req, miss ratio 0.3634
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size   367876, 45623306 req, miss ratio 0.3536
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size   613126, 45623306 req, miss ratio 0.3402
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size   919690, 45623306 req, miss ratio 0.3291
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size  1226253, 45623306 req, miss ratio 0.3213
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size  1839380, 45623306 req, miss ratio 0.3109
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size  2452507, 45623306 req, miss ratio 0.3019
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size  3678761, 45623306 req, miss ratio 0.2934
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size  4905014, 45623306 req, miss ratio 0.2836
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size  7357522, 45623306 req, miss ratio 0.2739
+/Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst Sieve cache size  9810029, 45623306 req, miss ratio 0.2701
+[32m[INFO]  10-10-2026 18:51:48 cli_reader_utils.c:268  (tid=8270339712): calculating working set size...
+[0m[32m[INFO]  10-10-2026 18:51:51 cli_reader_utils.c:298  (tid=8270339712): working set size: 12262537 object 12262537 byte
+[0m[32m[INFO]  10-10-2026 18:51:51 cli_parser.c:598  (tid=8270339712): trace path: /Users/aryanrana/Documents/ACN project/traces/meta_reag.oracleGeneral.zst, trace_type ORACLE_GENERAL_TRACE, ofilepath /Users/aryanrana/Documents/ACN project/experiments/results/raw/meta_reag__sieve.cachesim, 10 threads, warmup -1 sec, total 1 algo x 20 size = 20 caches, sieve, ignore object size
+[0m[32m[INFO]  10-10-2026 18:51:51 simulator.c:309  (tid=8270339712): simulate_with_multi_caches starts computation, num_warmup_req 0, start cache Sieve size 1KiB, end cache Sieve size 9MiB, 20 caches, 10 threads, please wait
+[0m

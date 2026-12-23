@@ -1,0 +1,93 @@
+median of 5 runs; 4,000,000 ops per thread
+largest (max-min)/median spread over reps: 66%
+
+== Zipf 0.99, 1M keys, cache 10% ==
+throughput (Mops/s):
+threads          1     2     4     8     16
+algo                                       
+LRU             4.5   3.9   3.2   3.1   2.6
+SIEVE          11.5   9.6   8.6   8.2   7.7
+SIEVE-AD        4.2   3.8   3.6   3.1   2.9
+LRU-sh16        5.0   5.6   7.0   7.0   7.7
+SIEVE-sh16      6.1  11.3  16.3  18.1  23.3
+SIEVE-AD-sh16   3.5   5.6   6.0   8.1  11.5
+p99 latency (us):
+threads         1    2     4     8      16
+algo                                      
+LRU            1.1  7.3  37.0  91.7  208.8
+SIEVE          0.7  3.2   2.8   4.1   32.0
+SIEVE-AD       1.5  5.0   6.6  27.3   90.7
+LRU-sh16       1.0  2.2   3.6   8.9   35.8
+SIEVE-sh16     1.1  1.1   1.3   2.3    2.7
+SIEVE-AD-sh16  1.6  2.1   3.1   4.2    8.6
+miss ratio at 16 threads:
+algo
+LRU              0.2336
+SIEVE            0.1911
+SIEVE-AD         0.1944
+LRU-sh16         0.2336
+SIEVE-sh16       0.1897
+SIEVE-AD-sh16    0.1945
+at 16 threads: SIEVE/LRU = 2.96x, SIEVE-sh16/LRU-sh16 = 3.04x, SIEVE-AD-sh16/LRU-sh16 = 1.50x, SIEVE-AD-sh16/SIEVE-sh16 = 0.50x
+scaling 1 -> 16 threads: LRU 0.6x, SIEVE 0.7x, SIEVE-AD 0.7x, LRU-sh16 1.5x, SIEVE-sh16 3.8x, SIEVE-AD-sh16 3.3x
+
+== Twitter cluster53, cache 10% (~6% misses) ==
+throughput (Mops/s):
+threads          1     2     4     8     16
+algo                                       
+LRU             9.7   6.9   5.1   4.0   3.4
+SIEVE          22.2  15.3  15.4  14.3  12.5
+SIEVE-AD       11.1   9.8   7.6   7.8   6.5
+LRU-sh16       11.7  10.7  10.7  10.5  10.8
+SIEVE-sh16     12.2  19.9  27.3  35.0  38.1
+SIEVE-AD-sh16   8.7  13.6  20.7  23.5  28.4
+p99 latency (us):
+threads         1    2     4     8      16
+algo                                      
+LRU            0.9  5.5  12.3  63.6  160.0
+SIEVE          0.5  1.7   1.2   1.6    3.6
+SIEVE-AD       0.9  2.8   2.4   3.2    5.7
+LRU-sh16       0.7  2.0   2.4   5.4   19.8
+SIEVE-sh16     0.9  1.0   1.0   1.2    1.8
+SIEVE-AD-sh16  1.2  1.3   1.4   2.1    3.1
+miss ratio at 16 threads:
+algo
+LRU              0.0820
+SIEVE            0.0755
+SIEVE-AD         0.0752
+LRU-sh16         0.0821
+SIEVE-sh16       0.0755
+SIEVE-AD-sh16    0.0754
+at 16 threads: SIEVE/LRU = 3.67x, SIEVE-sh16/LRU-sh16 = 3.51x, SIEVE-AD-sh16/LRU-sh16 = 2.62x, SIEVE-AD-sh16/SIEVE-sh16 = 0.75x
+scaling 1 -> 16 threads: LRU 0.4x, SIEVE 0.6x, SIEVE-AD 0.6x, LRU-sh16 0.9x, SIEVE-sh16 3.1x, SIEVE-AD-sh16 3.3x
+
+== Twitter cluster50, cache 1% (~55% misses) ==
+throughput (Mops/s):
+threads         1    2    4    8    16
+algo                                  
+LRU            7.2  4.0  5.2  4.8  4.2
+SIEVE          9.2  7.3  5.7  5.3  4.7
+SIEVE-AD       5.4  3.6  3.4  3.1  3.0
+LRU-sh16       8.4  6.8  6.9  7.4  8.5
+SIEVE-sh16     8.3  7.4  7.9  8.4  9.9
+SIEVE-AD-sh16  4.7  4.9  5.2  6.2  7.2
+p99 latency (us):
+threads         1    2     4     8      16
+algo                                      
+LRU            0.5  7.2  18.0  58.2  194.1
+SIEVE          0.5  5.2  10.8  28.7  119.9
+SIEVE-AD       0.7  7.2  12.3  46.9  218.2
+LRU-sh16       0.5  2.1   3.7   9.4   34.1
+SIEVE-sh16     0.5  2.1   2.7   6.6   27.9
+SIEVE-AD-sh16  0.8  2.3   4.2  13.8   41.6
+miss ratio at 16 threads:
+algo
+LRU              0.6778
+SIEVE            0.6881
+SIEVE-AD         0.6831
+LRU-sh16         0.6792
+SIEVE-sh16       0.7004
+SIEVE-AD-sh16    0.6906
+at 16 threads: SIEVE/LRU = 1.10x, SIEVE-sh16/LRU-sh16 = 1.17x, SIEVE-AD-sh16/LRU-sh16 = 0.84x, SIEVE-AD-sh16/SIEVE-sh16 = 0.72x
+scaling 1 -> 16 threads: LRU 0.6x, SIEVE 0.5x, SIEVE-AD 0.6x, LRU-sh16 1.0x, SIEVE-sh16 1.2x, SIEVE-AD-sh16 1.5x
+

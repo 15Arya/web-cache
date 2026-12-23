@@ -1,0 +1,26 @@
+
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size       72, 26142189 req, miss ratio 0.6908
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size      145, 26142189 req, miss ratio 0.6218
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size      363, 26142189 req, miss ratio 0.5227
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size      726, 26142189 req, miss ratio 0.4452
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size     1452, 26142189 req, miss ratio 0.2946
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size     2179, 26142189 req, miss ratio 0.2415
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size     3632, 26142189 req, miss ratio 0.1979
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size     5448, 26142189 req, miss ratio 0.1676
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size     7264, 26142189 req, miss ratio 0.1484
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size    14528, 26142189 req, miss ratio 0.1097
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size    21793, 26142189 req, miss ratio 0.0914
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size    36322, 26142189 req, miss ratio 0.0722
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size    54483, 26142189 req, miss ratio 0.0599
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size    72644, 26142189 req, miss ratio 0.0531
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   108966, 26142189 req, miss ratio 0.0456
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   145289, 26142189 req, miss ratio 0.0385
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   217933, 26142189 req, miss ratio 0.0327
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   290578, 26142189 req, miss ratio 0.0302
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   435867, 26142189 req, miss ratio 0.0283
+/Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   581156, 26142189 req, miss ratio 0.0279
+[32m[INFO]  10-10-2026 18:49:38 cli_reader_utils.c:268  (tid=8270339712): calculating working set size...
+[0m[32m[INFO]  10-10-2026 18:49:39 cli_reader_utils.c:298  (tid=8270339712): working set size: 726445 object 726445 byte
+[0m[32m[INFO]  10-10-2026 18:49:39 cli_parser.c:598  (tid=8270339712): trace path: /Users/aryanrana/Documents/ACN project/traces/cluster53.oracleGeneral.sample10.zst, trace_type ORACLE_GENERAL_TRACE, ofilepath /Users/aryanrana/Documents/ACN project/experiments/results/raw/cluster53__lru.cachesim, 10 threads, warmup -1 sec, total 1 algo x 20 size = 20 caches, lru, ignore object size
+[0m[32m[INFO]  10-10-2026 18:49:39 simulator.c:309  (tid=8270339712): simulate_with_multi_caches starts computation, num_warmup_req 0, start cache LRU size 72B, end cache LRU size 568KiB, 20 caches, 10 threads, please wait
+[0m

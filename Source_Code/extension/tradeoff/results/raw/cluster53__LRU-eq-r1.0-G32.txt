@@ -1,0 +1,21 @@
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size       74, 26142189 req, miss ratio 0.6881
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size      148, 26142189 req, miss ratio 0.6197
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size      370, 26142189 req, miss ratio 0.5204
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size      741, 26142189 req, miss ratio 0.4429
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size     1483, 26142189 req, miss ratio 0.2916
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size     2225, 26142189 req, miss ratio 0.2396
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size     3708, 26142189 req, miss ratio 0.1962
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size     5563, 26142189 req, miss ratio 0.1661
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size     7417, 26142189 req, miss ratio 0.1471
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size    14835, 26142189 req, miss ratio 0.1087
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size    22253, 26142189 req, miss ratio 0.0906
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size    37088, 26142189 req, miss ratio 0.0715
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size    55632, 26142189 req, miss ratio 0.0594
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size    74177, 26142189 req, miss ratio 0.0527
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   111265, 26142189 req, miss ratio 0.0453
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   148354, 26142189 req, miss ratio 0.0382
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   222531, 26142189 req, miss ratio 0.0325
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   296708, 26142189 req, miss ratio 0.0301
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   445062, 26142189 req, miss ratio 0.0283
+/home/soham/sieve/traces/cluster53.oracleGeneral.sample10.zst LRU cache size   593417, 26142189 req, miss ratio 0.0279
+[0m[32m[INFO]  11-20-2026 10:36:27 cli_reader_utils.c:297  (tid=135144959222272): working set size: 726445 object 726445 byte

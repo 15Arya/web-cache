@@ -1,0 +1,300 @@
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size     3504, 96680668 req, miss ratio 0.7099
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size     7008, 96680668 req, miss ratio 0.6963
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    17520, 96680668 req, miss ratio 0.6764
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    35040, 96680668 req, miss ratio 0.6595
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    70080, 96680668 req, miss ratio 0.6414
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   105120, 96680668 req, miss ratio 0.6300
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   175201, 96680668 req, miss ratio 0.6144
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   262802, 96680668 req, miss ratio 0.6008
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   350402, 96680668 req, miss ratio 0.5899
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   700805, 96680668 req, miss ratio 0.5623
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  1051208, 96680668 req, miss ratio 0.5436
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  1752014, 96680668 req, miss ratio 0.5157
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  2628021, 96680668 req, miss ratio 0.4929
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  3504028, 96680668 req, miss ratio 0.4757
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  5256042, 96680668 req, miss ratio 0.4520
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  7008056, 96680668 req, miss ratio 0.4339
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 10512084, 96680668 req, miss ratio 0.4129
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 14016112, 96680668 req, miss ratio 0.3932
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 21024168, 96680668 req, miss ratio 0.3734
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 28032224, 96680668 req, miss ratio 0.3648
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     3504, 96680668 req, miss ratio 0.7128
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     7008, 96680668 req, miss ratio 0.6983
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    17520, 96680668 req, miss ratio 0.6776
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    35040, 96680668 req, miss ratio 0.6606
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    70080, 96680668 req, miss ratio 0.6423
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   105120, 96680668 req, miss ratio 0.6309
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   175201, 96680668 req, miss ratio 0.6153
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   262802, 96680668 req, miss ratio 0.6016
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   350402, 96680668 req, miss ratio 0.5908
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   700805, 96680668 req, miss ratio 0.5615
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1051208, 96680668 req, miss ratio 0.5435
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1752014, 96680668 req, miss ratio 0.5167
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  2628021, 96680668 req, miss ratio 0.4940
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  3504028, 96680668 req, miss ratio 0.4772
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  5256042, 96680668 req, miss ratio 0.4533
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  7008056, 96680668 req, miss ratio 0.4355
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 10512084, 96680668 req, miss ratio 0.4140
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 14016112, 96680668 req, miss ratio 0.3936
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 21024168, 96680668 req, miss ratio 0.3734
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 28032225, 96680668 req, miss ratio 0.3648
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size     3504, 96680668 req, miss ratio 0.7093
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size     7008, 96680668 req, miss ratio 0.6958
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    17520, 96680668 req, miss ratio 0.6760
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    35040, 96680668 req, miss ratio 0.6592
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    70080, 96680668 req, miss ratio 0.6410
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   105120, 96680668 req, miss ratio 0.6296
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   175201, 96680668 req, miss ratio 0.6140
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   262802, 96680668 req, miss ratio 0.6003
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   350402, 96680668 req, miss ratio 0.5898
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   700805, 96680668 req, miss ratio 0.5599
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  1051208, 96680668 req, miss ratio 0.5419
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  1752014, 96680668 req, miss ratio 0.5151
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  2628021, 96680668 req, miss ratio 0.4918
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  3504028, 96680668 req, miss ratio 0.4746
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  5256042, 96680668 req, miss ratio 0.4511
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  7008056, 96680668 req, miss ratio 0.4329
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 10512084, 96680668 req, miss ratio 0.4119
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 14016112, 96680668 req, miss ratio 0.3929
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 21024168, 96680668 req, miss ratio 0.3733
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 28032224, 96680668 req, miss ratio 0.3648
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     3504, 96680668 req, miss ratio 0.7128
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     7008, 96680668 req, miss ratio 0.6983
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    17520, 96680668 req, miss ratio 0.6776
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    35040, 96680668 req, miss ratio 0.6606
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    70080, 96680668 req, miss ratio 0.6423
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   105120, 96680668 req, miss ratio 0.6309
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   175201, 96680668 req, miss ratio 0.6153
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   262802, 96680668 req, miss ratio 0.6016
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   350402, 96680668 req, miss ratio 0.5908
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   700805, 96680668 req, miss ratio 0.5615
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1051208, 96680668 req, miss ratio 0.5435
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1752014, 96680668 req, miss ratio 0.5167
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  2628021, 96680668 req, miss ratio 0.4940
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  3504028, 96680668 req, miss ratio 0.4772
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  5256042, 96680668 req, miss ratio 0.4533
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  7008056, 96680668 req, miss ratio 0.4355
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 10512084, 96680668 req, miss ratio 0.4140
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 14016113, 96680668 req, miss ratio 0.3936
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 21024169, 96680668 req, miss ratio 0.3734
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 28032226, 96680668 req, miss ratio 0.3648
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     3504, 96680668 req, miss ratio 0.7128
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     7008, 96680668 req, miss ratio 0.6983
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    17520, 96680668 req, miss ratio 0.6776
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    35040, 96680668 req, miss ratio 0.6606
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    70080, 96680668 req, miss ratio 0.6423
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   105120, 96680668 req, miss ratio 0.6309
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   175201, 96680668 req, miss ratio 0.6153
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   262802, 96680668 req, miss ratio 0.6016
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   350402, 96680668 req, miss ratio 0.5908
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   700805, 96680668 req, miss ratio 0.5615
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1051208, 96680668 req, miss ratio 0.5435
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1752014, 96680668 req, miss ratio 0.5167
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  2628021, 96680668 req, miss ratio 0.4940
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  3504028, 96680668 req, miss ratio 0.4772
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  5256042, 96680668 req, miss ratio 0.4533
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  7008057, 96680668 req, miss ratio 0.4355
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 10512085, 96680668 req, miss ratio 0.4140
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 14016114, 96680668 req, miss ratio 0.3936
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 21024171, 96680668 req, miss ratio 0.3734
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 28032229, 96680668 req, miss ratio 0.3648
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size     3504, 96680668 req, miss ratio 0.7085
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size     7008, 96680668 req, miss ratio 0.6951
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    17520, 96680668 req, miss ratio 0.6753
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    35040, 96680668 req, miss ratio 0.6584
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    70080, 96680668 req, miss ratio 0.6401
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   105120, 96680668 req, miss ratio 0.6288
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   175201, 96680668 req, miss ratio 0.6127
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   262802, 96680668 req, miss ratio 0.5991
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   350402, 96680668 req, miss ratio 0.5885
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   700805, 96680668 req, miss ratio 0.5593
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  1051208, 96680668 req, miss ratio 0.5399
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  1752014, 96680668 req, miss ratio 0.5131
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  2628021, 96680668 req, miss ratio 0.4899
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  3504028, 96680668 req, miss ratio 0.4725
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  5256042, 96680668 req, miss ratio 0.4487
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  7008056, 96680668 req, miss ratio 0.4307
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 10512084, 96680668 req, miss ratio 0.4097
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 14016112, 96680668 req, miss ratio 0.3922
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 21024168, 96680668 req, miss ratio 0.3733
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 28032224, 96680668 req, miss ratio 0.3648
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     3504, 96680668 req, miss ratio 0.7128
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     7008, 96680668 req, miss ratio 0.6983
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    17520, 96680668 req, miss ratio 0.6776
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    35040, 96680668 req, miss ratio 0.6606
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    70080, 96680668 req, miss ratio 0.6423
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   105120, 96680668 req, miss ratio 0.6309
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   175201, 96680668 req, miss ratio 0.6153
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   262802, 96680668 req, miss ratio 0.6016
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   350402, 96680668 req, miss ratio 0.5908
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   700805, 96680668 req, miss ratio 0.5615
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1051208, 96680668 req, miss ratio 0.5435
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1752014, 96680668 req, miss ratio 0.5167
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  2628021, 96680668 req, miss ratio 0.4940
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  3504029, 96680668 req, miss ratio 0.4772
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  5256043, 96680668 req, miss ratio 0.4533
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  7008058, 96680668 req, miss ratio 0.4355
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 10512087, 96680668 req, miss ratio 0.4140
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 14016117, 96680668 req, miss ratio 0.3936
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 21024175, 96680668 req, miss ratio 0.3734
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 28032234, 96680668 req, miss ratio 0.3648
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size     3504, 96680668 req, miss ratio 0.7077
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size     7008, 96680668 req, miss ratio 0.6944
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    17520, 96680668 req, miss ratio 0.6745
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    35040, 96680668 req, miss ratio 0.6576
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    70080, 96680668 req, miss ratio 0.6392
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   105120, 96680668 req, miss ratio 0.6275
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   175201, 96680668 req, miss ratio 0.6117
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   262802, 96680668 req, miss ratio 0.5978
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   350402, 96680668 req, miss ratio 0.5866
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   700805, 96680668 req, miss ratio 0.5580
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  1051208, 96680668 req, miss ratio 0.5383
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  1752014, 96680668 req, miss ratio 0.5115
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  2628021, 96680668 req, miss ratio 0.4875
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  3504028, 96680668 req, miss ratio 0.4705
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  5256042, 96680668 req, miss ratio 0.4459
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size  7008056, 96680668 req, miss ratio 0.4286
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 10512084, 96680668 req, miss ratio 0.4072
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 14016112, 96680668 req, miss ratio 0.3914
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 21024168, 96680668 req, miss ratio 0.3733
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size 28032224, 96680668 req, miss ratio 0.3648
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     3504, 96680668 req, miss ratio 0.7128
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     7008, 96680668 req, miss ratio 0.6983
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    17520, 96680668 req, miss ratio 0.6776
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    35040, 96680668 req, miss ratio 0.6606
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    70080, 96680668 req, miss ratio 0.6423
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   105120, 96680668 req, miss ratio 0.6309
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   175201, 96680668 req, miss ratio 0.6153
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   262802, 96680668 req, miss ratio 0.6016
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   350403, 96680668 req, miss ratio 0.5908
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   700806, 96680668 req, miss ratio 0.5615
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1051209, 96680668 req, miss ratio 0.5435
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1752015, 96680668 req, miss ratio 0.5167
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  2628022, 96680668 req, miss ratio 0.4940
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  3504030, 96680668 req, miss ratio 0.4772
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  5256045, 96680668 req, miss ratio 0.4533
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  7008061, 96680668 req, miss ratio 0.4355
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 10512091, 96680668 req, miss ratio 0.4140
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 14016122, 96680668 req, miss ratio 0.3936
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 21024183, 96680668 req, miss ratio 0.3734
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 28032244, 96680668 req, miss ratio 0.3648
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     3504, 96680668 req, miss ratio 0.7128
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     7008, 96680668 req, miss ratio 0.6983
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    17520, 96680668 req, miss ratio 0.6776
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    35040, 96680668 req, miss ratio 0.6606
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    70080, 96680668 req, miss ratio 0.6423
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   105120, 96680668 req, miss ratio 0.6309
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   175201, 96680668 req, miss ratio 0.6153
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   262802, 96680668 req, miss ratio 0.6016
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   350403, 96680668 req, miss ratio 0.5908
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   700806, 96680668 req, miss ratio 0.5615
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1051209, 96680668 req, miss ratio 0.5435
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  1752016, 96680668 req, miss ratio 0.5167
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  2628024, 96680668 req, miss ratio 0.4940
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  3504033, 96680668 req, miss ratio 0.4772
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  5256049, 96680668 req, miss ratio 0.4533
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size  7008066, 96680668 req, miss ratio 0.4355
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 10512099, 96680668 req, miss ratio 0.4140
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 14016132, 96680668 req, miss ratio 0.3936
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 21024198, 96680668 req, miss ratio 0.3734
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size 28032265, 96680668 req, miss ratio 0.3648
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     3504, 96680668 req, miss ratio 0.7093
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     7008, 96680668 req, miss ratio 0.6983
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    17520, 96680668 req, miss ratio 0.6829
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    35040, 96680668 req, miss ratio 0.6691
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    70080, 96680668 req, miss ratio 0.6527
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   105120, 96680668 req, miss ratio 0.6414
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   175201, 96680668 req, miss ratio 0.6252
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   262802, 96680668 req, miss ratio 0.6112
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   350402, 96680668 req, miss ratio 0.6001
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   700805, 96680668 req, miss ratio 0.5724
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  1051208, 96680668 req, miss ratio 0.5552
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  1752014, 96680668 req, miss ratio 0.5312
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  2628021, 96680668 req, miss ratio 0.5098
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  3504029, 96680668 req, miss ratio 0.4932
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  5256043, 96680668 req, miss ratio 0.4670
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  7008058, 96680668 req, miss ratio 0.4438
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 10512087, 96680668 req, miss ratio 0.4160
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 14016117, 96680668 req, miss ratio 0.3950
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 21024175, 96680668 req, miss ratio 0.3729
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 28032234, 96680668 req, miss ratio 0.3644
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     3504, 96680668 req, miss ratio 0.7093
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     7008, 96680668 req, miss ratio 0.6983
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    17520, 96680668 req, miss ratio 0.6829
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    35040, 96680668 req, miss ratio 0.6691
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    70080, 96680668 req, miss ratio 0.6527
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   105120, 96680668 req, miss ratio 0.6414
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   175201, 96680668 req, miss ratio 0.6252
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   262802, 96680668 req, miss ratio 0.6112
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   350403, 96680668 req, miss ratio 0.6001
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   700806, 96680668 req, miss ratio 0.5724
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  1051209, 96680668 req, miss ratio 0.5552
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  1752015, 96680668 req, miss ratio 0.5312
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  2628022, 96680668 req, miss ratio 0.5098
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  3504030, 96680668 req, miss ratio 0.4932
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  5256045, 96680668 req, miss ratio 0.4670
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  7008061, 96680668 req, miss ratio 0.4438
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 10512091, 96680668 req, miss ratio 0.4160
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 14016122, 96680668 req, miss ratio 0.3950
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 21024183, 96680668 req, miss ratio 0.3729
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 28032244, 96680668 req, miss ratio 0.3644
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     3504, 96680668 req, miss ratio 0.7093
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     7008, 96680668 req, miss ratio 0.6983
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    17520, 96680668 req, miss ratio 0.6829
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    35040, 96680668 req, miss ratio 0.6691
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    70080, 96680668 req, miss ratio 0.6527
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   105120, 96680668 req, miss ratio 0.6414
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   175201, 96680668 req, miss ratio 0.6252
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   262802, 96680668 req, miss ratio 0.6112
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   350403, 96680668 req, miss ratio 0.6001
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   700806, 96680668 req, miss ratio 0.5724
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  1051209, 96680668 req, miss ratio 0.5552
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  1752016, 96680668 req, miss ratio 0.5312
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  2628024, 96680668 req, miss ratio 0.5098
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  3504033, 96680668 req, miss ratio 0.4932
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  5256049, 96680668 req, miss ratio 0.4670
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size  7008066, 96680668 req, miss ratio 0.4438
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 10512099, 96680668 req, miss ratio 0.4160
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 14016132, 96680668 req, miss ratio 0.3950
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 21024198, 96680668 req, miss ratio 0.3729
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size 28032265, 96680668 req, miss ratio 0.3644
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size      356GiB, 96680668 req, miss ratio 0.6793, byte miss ratio 0.2910
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size      712GiB, 96680668 req, miss ratio 0.6645, byte miss ratio 0.2865
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     1424GiB, 96680668 req, miss ratio 0.6470, byte miss ratio 0.2815
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     3560GiB, 96680668 req, miss ratio 0.6185, byte miss ratio 0.2741
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     7121GiB, 96680668 req, miss ratio 0.5934, byte miss ratio 0.2678
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    14243GiB, 96680668 req, miss ratio 0.5668, byte miss ratio 0.2600
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    35608GiB, 96680668 req, miss ratio 0.5247, byte miss ratio 0.2427
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    71217GiB, 96680668 req, miss ratio 0.4856, byte miss ratio 0.2254
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   142434GiB, 96680668 req, miss ratio 0.4392, byte miss ratio 0.2034
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   284869GiB, 96680668 req, miss ratio 0.4029, byte miss ratio 0.1872
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size      356GiB, 96680668 req, miss ratio 0.6869, byte miss ratio 0.2921
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size      712GiB, 96680668 req, miss ratio 0.6724, byte miss ratio 0.2877
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     1424GiB, 96680668 req, miss ratio 0.6554, byte miss ratio 0.2826
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     3560GiB, 96680668 req, miss ratio 0.6292, byte miss ratio 0.2751
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size     7121GiB, 96680668 req, miss ratio 0.6061, byte miss ratio 0.2691
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    14243GiB, 96680668 req, miss ratio 0.5802, byte miss ratio 0.2614
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    35608GiB, 96680668 req, miss ratio 0.5409, byte miss ratio 0.2460
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size    71217GiB, 96680668 req, miss ratio 0.5033, byte miss ratio 0.2293
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   142434GiB, 96680668 req, miss ratio 0.4598, byte miss ratio 0.2091
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve cache size   284869GiB, 96680668 req, miss ratio 0.4267, byte miss ratio 0.1947
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size      356GiB, 96680668 req, miss ratio 0.6855, byte miss ratio 0.2919
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size      712GiB, 96680668 req, miss ratio 0.6706, byte miss ratio 0.2874
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size     1424GiB, 96680668 req, miss ratio 0.6532, byte miss ratio 0.2822
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size     3560GiB, 96680668 req, miss ratio 0.6264, byte miss ratio 0.2748
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size     7121GiB, 96680668 req, miss ratio 0.6030, byte miss ratio 0.2688
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    14243GiB, 96680668 req, miss ratio 0.5772, byte miss ratio 0.2611
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    35608GiB, 96680668 req, miss ratio 0.5364, byte miss ratio 0.2451
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size    71217GiB, 96680668 req, miss ratio 0.4976, byte miss ratio 0.2277
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   142434GiB, 96680668 req, miss ratio 0.4555, byte miss ratio 0.2078
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst Sieve-AD cache size   284869GiB, 96680668 req, miss ratio 0.4228, byte miss ratio 0.1933
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size      356GiB, 96680668 req, miss ratio 0.6793, byte miss ratio 0.2910
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size      712GiB, 96680668 req, miss ratio 0.6645, byte miss ratio 0.2865
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     1424GiB, 96680668 req, miss ratio 0.6470, byte miss ratio 0.2815
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     3560GiB, 96680668 req, miss ratio 0.6185, byte miss ratio 0.2741
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size     7121GiB, 96680668 req, miss ratio 0.5934, byte miss ratio 0.2678
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    14243GiB, 96680668 req, miss ratio 0.5668, byte miss ratio 0.2600
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    35608GiB, 96680668 req, miss ratio 0.5247, byte miss ratio 0.2427
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size    71217GiB, 96680668 req, miss ratio 0.4856, byte miss ratio 0.2254
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   142434GiB, 96680668 req, miss ratio 0.4392, byte miss ratio 0.2034
+/home/soham/sieve/traces/meta_rnha.oracleGeneral.zst LRU cache size   284869GiB, 96680668 req, miss ratio 0.4029, byte miss ratio 0.1872

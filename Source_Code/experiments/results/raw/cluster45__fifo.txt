@@ -1,0 +1,26 @@
+
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size      654, 22288116 req, miss ratio 0.5725
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size     1309, 22288116 req, miss ratio 0.5590
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size     3274, 22288116 req, miss ratio 0.5406
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size     6548, 22288116 req, miss ratio 0.5249
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size    13097, 22288116 req, miss ratio 0.5043
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size    19645, 22288116 req, miss ratio 0.4922
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size    32743, 22288116 req, miss ratio 0.4768
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size    49114, 22288116 req, miss ratio 0.4626
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size    65486, 22288116 req, miss ratio 0.4531
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size   130972, 22288116 req, miss ratio 0.4334
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size   196459, 22288116 req, miss ratio 0.4231
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size   327432, 22288116 req, miss ratio 0.4102
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size   491148, 22288116 req, miss ratio 0.3996
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size   654864, 22288116 req, miss ratio 0.3916
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size   982296, 22288116 req, miss ratio 0.3790
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size  1309729, 22288116 req, miss ratio 0.3677
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size  1964593, 22288116 req, miss ratio 0.3511
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size  2619458, 22288116 req, miss ratio 0.3367
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size  3929187, 22288116 req, miss ratio 0.3151
+/Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst FIFO cache size  5238916, 22288116 req, miss ratio 0.3015
+[32m[INFO]  10-10-2026 18:50:23 cli_reader_utils.c:268  (tid=8270339712): calculating working set size...
+[0m[32m[INFO]  10-10-2026 18:50:25 cli_reader_utils.c:298  (tid=8270339712): working set size: 6548645 object 6548645 byte
+[0m[32m[INFO]  10-10-2026 18:50:25 cli_parser.c:598  (tid=8270339712): trace path: /Users/aryanrana/Documents/ACN project/traces/cluster45.oracleGeneral.sample10.zst, trace_type ORACLE_GENERAL_TRACE, ofilepath /Users/aryanrana/Documents/ACN project/experiments/results/raw/cluster45__fifo.cachesim, 10 threads, warmup -1 sec, total 1 algo x 20 size = 20 caches, fifo, ignore object size
+[0m[32m[INFO]  10-10-2026 18:50:25 simulator.c:309  (tid=8270339712): simulate_with_multi_caches starts computation, num_warmup_req 0, start cache FIFO size 654B, end cache FIFO size 5MiB, 20 caches, 10 threads, please wait
+[0m
